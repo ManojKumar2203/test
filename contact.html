@@ -1,806 +1,3058 @@
 <!DOCTYPE html>
-<html lang="en" class="dark" style="color-scheme: dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact Us - Divine Devs</title>
-    <link rel="shortcut icon" href="logo/white logo.png" type="image/x-icon">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" crossorigin="" href="styles.css" />
+  <title>Contact Us | Divine Devs</title>
+  <meta name="description" content="Contact Divine Devs for professional web development, digital marketing, engineering projects, design and more. Free consultation available. Get in touch today!">
+  <meta name="keywords" content="contact divine devs, hire web developers, web development quote, software development consultation, get project estimate">
+  <link rel="canonical" href="https://divinedevs.in/contact">
 
-    <!-- Google Tag Manager -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NRWQ4PHL"></script>
-    <script>
-      (function (w, d, s, l, i) {
-        w[l] = w[l] || [];
-        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
-        var f = d.getElementsByTagName(s)[0],
-          j = d.createElement(s),
-          dl = l != "dataLayer" ? "&l=" + l : "";
-        j.async = true;
-        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-        f.parentNode.insertBefore(j, f);
-      })(window, document, "script", "dataLayer", "GTM-NRWQ4PHL");
-    </script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Divine Devs">
+  <meta property="og:title" content="Contact Us - Get Free Consultation | Divine Devs">
+  <meta property="og:description" content="Contact Divine Devs for professional web development, digital marketing, and design services. Free consultation available. Get in touch today!">
+  <meta property="og:url" content="https://divinedevs.in/contact">
+  <meta property="og:image" content="/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Us - Get Free Consultation | Divine Devs">
+  <meta name="twitter:description" content="Contact Divine Devs for professional web development, digital marketing, and design services. Free consultation available. Get in touch today!">
+  <meta name="twitter:image" content="/assets/og-image.jpg">
 
-    <!-- Google Ads Conversion Tag -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16768688988"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() { dataLayer.push(arguments); }
-      gtag("js", new Date());
-      gtag("config", "AW-16768688988");
-    </script>
+  <link rel="shortcut icon" href="logo/4. icon white.png" type="image/png">
 
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="/assets/og-image.jpg" />
-    <meta property="og:site_name" content="Divine Devs" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="/assets/og-image.jpg" />
-    <link rel="canonical" href="https://divinedevs.in/contact" />
-    <meta name="description" content="Contact Divine Devs for professional web development, digital marketing, Projects, and more. Free consultation available. Get in touch today!" />
-    <meta name="keywords" content="contact divine devs, hire web developers, web development quote, software development consultation, get project estimate" />
-    <meta property="og:title" content="Contact Us - Get Free Consultation | Divine Devs" />
-    <meta property="og:description" content="Contact Divine Devs for professional web development, digital marketing, and design services. Free consultation available. Get in touch today!" />
-    <meta property="og:url" content="https://divinedevs.in/contact" />
-    <meta name="twitter:title" content="Contact Us - Get Free Consultation | Divine Devs" />
-    <meta name="twitter:description" content="Contact Divine Devs for professional web development, digital marketing, and design services. Free consultation available. Get in touch today!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://divinedevs.in/" },
-          { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://divinedevs.in/contact" }
-        ]
-      }
-    </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://divinedevs.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://divinedevs.in/contact" }
+    ]
+  }
+  </script>
 
-    <style>
-      /* Native select styling to match the design */
-      .native-select {
-        appearance: none;
-        -webkit-appearance: none;
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'%3E%3C/path%3E%3C/svg%3E");
-        background-repeat: no-repeat;
-        background-position: right 10px center;
-        background-size: 16px;
-        cursor: pointer;
-      }
-      .native-select option {
-        background-color: #1a1a2e;
-        color: #e2e8f0;
-      }
-    </style>
-  </head>
+  <!-- Google Tag Manager -->
+  <script>
+    (function (w, d, s, l, i) {
+      w[l] = w[l] || [];
+      w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+      var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != "dataLayer" ? "&l=" + l : "";
+      j.async = true;
+      j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", "dataLayer", "GTM-NRWQ4PHL");
+  </script>
 
-  <body>
-    <!-- Google Tag Manager (noscript) -->
-    <noscript>
-      <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NRWQ4PHL"
-        height="0" width="0" style="display:none;visibility:hidden"></iframe>
-    </noscript>
+  <!-- Google Ads Conversion Tag -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16768688988"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "AW-16768688988");
+  </script>
 
-    <div id="root">
-      <script>
-        !(function () {
-          var d = document.documentElement, c = d.classList;
-          c.remove("light", "dark");
-          d.style.colorScheme = "dark";
-          c.add("dark");
-        })();
-      </script>
+  <!-- turns on scroll animations only when JavaScript works -->
+  <script>document.documentElement.classList.add("js");</script>
 
-      <div class="min-h-screen flex flex-col relative">
+  <style>
+/* ==============================
+   DIVINE DEVS - MAIN STYLESHEET
+================================ */
 
-        <header class="sticky top-0 z-50 glass-elevated border-b border-border/20">
-          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-              <a class="flex items-center space-x-2 group" href="index.html">
-                <div class="w-8 h-8 black rounded-lg flex items-center justify-center group-hover:animate-pulse-glow transition-all">
-                  <img src="logo/white logo.png" alt="Divine Devs Logo" class="w-10 h-15" />
+:root {
+  --white: #FFFFFF;
+  --brown: #21150E;
+  --black: #100B07;
+  --orange: #FF6B00;
+  --cream: #FFF0E3;
+
+  --font-main: "DM Sans", sans-serif;
+  --font-heading: "Playfair Display", serif;
+
+  --shadow: 0 8px 25px rgba(33, 21, 14, 0.08);
+  --radius: 22px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: min(1200px, 92%);
+  margin: auto;
+}
+
+.section-padding {
+  padding: 85px 0;
+}
+
+
+
+/* =====================================
+   IPHONE LIQUID GLASS NAVBAR
+===================================== */
+.header {
+  position: fixed;
+  top: 15px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 0 2%;
+}
+
+
+/* MAIN GLASS */
+
+.navbar {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  min-height: 70px;
+  padding: 10px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: var(--white);
+
+  /* Liquid glass material */
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.22),
+      rgba(255,255,255,0.04) 40%,
+      rgba(255,255,255,0.12) 75%,
+      rgba(255,255,255,0.02)
+    ),
+    rgba(33, 21, 14, 0.68);
+
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+
+  border: 1px solid rgba(255,255,255,0.30);
+  border-radius: 22px;
+
+  box-shadow:
+    0 12px 35px rgba(0,0,0,0.20),
+    0 3px 10px rgba(0,0,0,0.08),
+    inset 0 1.5px 1px rgba(255,255,255,0.45),
+    inset 0 -1px 1px rgba(255,255,255,0.10);
+
+  transition: all 0.4s ease;
+}
+
+/* REFLECTIVE GLASS HIGHLIGHT */
+
+.navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      115deg,
+      rgba(255,255,255,0.28) 0%,
+      rgba(255,255,255,0.08) 18%,
+      transparent 40%,
+      transparent 70%,
+      rgba(255,255,255,0.12) 100%
+    );
+
+  border-radius: inherit;
+}
+
+/* TOP GLOSSY EDGE */
+
+.navbar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  width: 84%;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.8),
+    transparent
+  );
+
+  pointer-events: none;
+}
+
+
+/* Navbar scroll effect */
+
+.header {
+  transition: top 0.4s ease;
+}
+
+.header.scrolled {
+  top: 5px;
+}
+
+.header.scrolled .navbar {
+  background: rgba(16, 11, 7, 0.92);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  border: 1px solid rgba(255, 107, 0, 0.25);
+
+  box-shadow:
+    0 8px 30px rgba(16, 11, 7, 0.2),
+    0 0 15px rgba(255, 107, 0, 0.08);
+}
+
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 23px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.logo img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.logo b,
+.footer-logo b {
+  color: var(--orange);
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  position: relative;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.88);
+  transition: all 0.3s ease;
+}
+
+/* ORANGE INTERACTION */
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--orange);
+  text-shadow: 0 0 12px rgba(255,107,0,0.45);
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -9px;
+  width: 0;
+  height: 2px;
+
+  background: var(--orange);
+  border-radius: 10px;
+
+  transform: translateX(-50%);
+  box-shadow: 0 0 10px rgba(255,107,0,0.65);
+
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+/* DROPDOWN */
+
+.dropdown i {
+  font-size: 10px;
+  margin-left: 4px;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover i {
+  transform: rotate(180deg);
+  color: var(--orange);
+}
+
+/* ORANGE GLOSSY CTA */
+
+.nav-cta {
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #FF8A32,
+    #FF6B00 55%,
+    #E85A00
+  );
+
+  color: #FFFFFF;
+  padding: 13px 23px;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  border: 1px solid rgba(255,255,255,0.35);
+
+  box-shadow:
+    0 5px 15px rgba(255,107,0,0.25),
+    inset 0 1px 2px rgba(255,255,255,0.45);
+
+  transition: all 0.35s ease;
+}
+
+.nav-cta:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 25px rgba(255,107,0,0.4),
+    inset 0 1px 3px rgba(255,255,255,0.5);
+}
+
+/* MOBILE TOGGLE */
+
+.menu-toggle {
+  display: none;
+  color: var(--orange);
+  background: none;
+  border: 0;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .header {
+    padding: 0 4%;
+  }
+
+  .navbar {
+    padding: 10px 18px;
+    min-height: 65px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    padding: 30px 20px;
+
+    background: rgba(33,21,14,0.88);
+    backdrop-filter: blur(30px) saturate(180%);
+    -webkit-backdrop-filter: blur(30px) saturate(180%);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px);
+
+    transition: all 0.35s ease;
+  }
+
+  .nav-links.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+}
+
+
+
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  padding-top: 125px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.eyebrow span {
+  width: 38px;
+  height: 3px;
+  background: var(--orange);
+  border-radius: 5px;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 0.98;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: var(--orange);
+}
+
+.hero-content > p {
+  max-width: 430px;
+  font-size: 18px;
+  line-height: 1.55;
+  margin-top: 20px;
+  color: #302720;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 24px;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: white;
+  box-shadow: 0 7px 18px rgba(255, 107, 0, 0.2);
+}
+
+.btn-primary:hover {
+  background: var(--brown);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 2px solid var(--black);
+  color: var(--black);
+}
+
+.btn-outline:hover {
+  background: var(--black);
+  color: white;
+}
+
+.btn-outline i {
+  font-size: 22px;
+}
+
+.hero-image {
+  position: relative;
+  height: 440px;
+  width: 115%;
+  margin-left: -5%;
+  overflow: hidden;
+  border-radius: 0;
+
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0,0,0,0.25) 12%,
+      rgba(0,0,0,0.8) 30%,
+      black 48%
+    );
+
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0,0,0,0.25) 12%,
+      rgba(0,0,0,0.8) 30%,
+      black 48%
+    );
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(to bottom,
+      var(--white) 0%,
+      transparent 16%,
+      transparent 82%,
+      var(--white) 100%
+    );
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: 5%;
+  top: 15%;
+
+  background: var(--orange);
+  filter: blur(130px);
+  opacity: 0.15;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.image-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border: 3px solid var(--orange);
+  border-radius: 50%;
+  right: -80px;
+  top: 50px;
+  opacity: 0.5;
+  transform: rotate(-20deg) scaleY(0.45);
+  pointer-events: none;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.section-label span {
+  width: 80px;
+  height: 2px;
+  background: var(--orange);
+}
+
+.section-heading h2,
+.approach-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 46px);
+  line-height: 1.2;
+}
+
+.section-heading h2 span,
+.approach-content h2 span {
+  color: var(--orange);
+}
+
+.section-heading > p {
+  max-width: 560px;
+  margin: 8px auto 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+
+/* SERVICES */
+
+.services {
+  background: linear-gradient(
+    180deg,
+    var(--white),
+    var(--cream) 100%
+  );
+  border-radius: 45px 45px 0 0;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  position: relative;
+  min-height: 180px;
+  padding: 25px;
+  background: rgba(255, 240, 227, 0.7);
+  border: 1px solid rgba(33, 21, 14, 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-9px);
+  border-color: var(--orange);
+  box-shadow: 0 15px 35px rgba(255, 107, 0, 0.12);
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  background: linear-gradient(135deg, #FF8A26, var(--orange));
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 25px;
+  margin-bottom: 13px;
+}
+
+.service-card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 200px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 17px;
+  bottom: 17px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.card-arrow:hover {
+  transform: rotate(-45deg);
+  background: var(--black);
+}
+
+
+
+/* APPROACH SECTION */
+
+.approach {
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+/* PROCESS HEADING */
+
+.approach-heading {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 65px;
+}
+
+.approach-heading .small-heading {
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.approach-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 55px);
+  margin: 12px 0;
+  color: var(--black);
+}
+
+.approach-heading h2 span {
+  color: var(--orange);
+}
+
+.approach-heading p {
+  color: #6b625b;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* PROCESS GRID */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  position: relative;
+  gap: 18px;
+  margin-bottom: 100px;
+}
+
+/* CONNECTING LINE */
+
+.process-grid::before {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 9%;
+  width: 82%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--orange),
+    var(--brown),
+    var(--orange)
+  );
+  border-radius: 10px;
+}
+
+/* PROCESS ITEM */
+
+.process-item {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* PROCESS CIRCLE */
+
+.process-icon {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--black);
+  border: 3px solid var(--orange);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-shadow: 0 0 0 7px rgba(255, 107, 0, 0.08),
+              0 8px 25px rgba(33, 21, 14, 0.16);
+  transition: 0.35s ease;
+}
+
+.process-icon span {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--orange);
+}
+
+.process-icon i {
+  font-size: 23px;
+}
+
+.process-item:hover .process-icon {
+  background: var(--orange);
+  color: var(--white);
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(255, 107, 0, 0.3);
+}
+
+.process-item:hover .process-icon span {
+  color: var(--white);
+}
+
+/* PROCESS CARDS */
+
+.process-card {
+  background: var(--cream);
+  border: 1px solid rgba(255, 107, 0, 0.12);
+  border-radius: 18px;
+  padding: 20px 14px;
+  min-height: 120px;
+  transition: 0.35s ease;
+}
+
+.process-card h3 {
+  font-size: 19px;
+  color: var(--black);
+  margin-bottom: 9px;
+}
+
+.process-card p {
+  color: #65584f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.process-item:hover .process-card {
+  transform: translateY(-5px);
+  border-color: var(--orange);
+  box-shadow: 0 12px 30px rgba(33, 21, 14, 0.08);
+}
+
+/* ABOUT CONTENT GRID */
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.approach-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 52px);
+  margin: 12px 0;
+  color: var(--black);
+}
+
+.approach-content h2 span {
+  color: var(--orange);
+}
+
+.approach-content h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 23px;
+  color: var(--brown);
+}
+
+.approach-list {
+  list-style: none;
+  margin-bottom: 25px;
+  padding: 0;
+}
+
+.approach-list li {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: var(--brown);
+}
+
+.approach-list i {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--white);
+  background: var(--orange);
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+/* APPROACH IMAGE */
+
+.approach-image {
+  position: relative;
+  height: 370px;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 107, 0, 0.3);
+  box-shadow: 0 18px 45px rgba(33, 21, 14, 0.13);
+}
+
+.approach-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.approach-image:hover img {
+  transform: scale(1.05);
+}
+
+.approach-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(33, 21, 14, 0.18),
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .process-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 35px;
+  }
+
+  .process-grid::before {
+    display: none;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .approach-heading {
+    margin-bottom: 40px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 12px;
+    margin-bottom: 65px;
+  }
+
+  .process-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .process-card {
+    padding: 17px 10px;
+    min-height: 125px;
+  }
+
+  .process-card h3 {
+    font-size: 17px;
+  }
+
+  .process-card p {
+    font-size: 13px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .approach-image {
+    height: 270px;
+    border-radius: 20px;
+  }
+}
+
+
+
+/* STATS */
+
+.stats-section {
+  background: var(--cream);
+  border-radius: 20px;
+  padding: 22px 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 25px;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 5px 12px;
+  border-right: 1px solid rgba(255, 107, 0, 0.6);
+}
+
+.stat-item:last-child {
+  border: none;
+}
+
+.stat-item > i {
+  color: var(--orange);
+  font-size: 36px;
+}
+
+.stat-item h3 {
+  font-size: 25px;
+}
+
+.stat-item p {
+  font-size: 12px;
+}
+
+
+/* PROJECTS */
+
+.projects {
+  background: #fffaf5;
+}
+
+.project-placeholder {
+  background: var(--cream);
+  border: 1px dashed rgba(255, 107, 0, 0.6);
+  border-radius: 22px;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.project-placeholder > i {
+  color: var(--orange);
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.project-placeholder h3 {
+  margin-bottom: 8px;
+}
+
+.project-placeholder p {
+  color: #67584e;
+  margin-bottom: 15px;
+}
+
+.text-link {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+
+
+
+
+
+/* =====================================
+   CTA - APPLE TRANSPARENT SILVER GLASS
+===================================== */
+
+.cta-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  min-height: 165px;
+  padding: 30px 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  margin-bottom: 40px;
+  border-radius: 25px;
+
+  /* Transparent Silver Glossy Glass */
+  background:
+    radial-gradient(
+      circle at 90% 100%,
+      rgba(255, 255, 255, 0.65),
+      transparent 40%
+    ),
+    linear-gradient(
+      120deg,
+      rgba(148, 143, 143, 0.827) 0%,
+      rgba(248, 250, 252, 0.48) 45%,
+      rgba(148, 143, 143, 0.827)100%
+    );
+
+  color: #252525;
+
+  backdrop-filter: blur(30px) saturate(190%);
+  -webkit-backdrop-filter: blur(30px) saturate(190%);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  box-shadow:
+    0 15px 40px rgba(50, 60, 75, 0.08),
+    0 0 30px rgba(255, 255, 255, 0.35),
+    inset 0 1px 3px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 3px rgba(167, 176, 188, 0.25);
+
+  transition: all 0.4s ease;
+}
+
+/* =====================================
+   GLASS REFLECTION
+===================================== */
+
+.cta-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.75),
+    rgba(255, 255, 255, 0.25) 25%,
+    transparent 55%,
+    rgba(255, 255, 255, 0.35)
+  );
+}
+
+/* =====================================
+   SILVER GLOSSY LIGHT SWEEP
+===================================== */
+
+.cta-section::after {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: -40%;
+  width: 30%;
+  height: 300%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.65),
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+
+  transform: rotate(25deg);
+  transition: left 0.9s ease;
+  pointer-events: none;
+}
+
+.cta-section:hover::after {
+  left: 120%;
+}
+
+/* =====================================
+   CTA CONTENT
+===================================== */
+
+.cta-content {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-content > p:first-child {
+  font-size: 14px;
+  color: var(--orange);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cta-content h2 {
+  font-size: clamp(20px, 3vw, 25px);
+  color: #000000;
+  margin: 6px 0;
+  font-weight: 800;
+}
+
+.cta-content > p:last-child {
+  font-size: 13px;
+  color: #000000;
+}
+
+/* =====================================
+   HOVER EFFECT
+===================================== */
+
+.cta-section:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 20px 45px rgba(50, 60, 75, 0.12),
+    0 0 35px rgba(255, 255, 255, 0.5),
+    inset 0 1px 3px rgba(255, 255, 255, 1);
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 380px) {
+  .cta-section {
+    padding: 25px 18px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+}
+
+
+
+/* ROCKET ICON */
+
+.rocket-icon {
+
+  width: 100px;
+
+  height: 90px;
+
+  display: grid;
+
+  place-items: center;
+
+  color: var(--orange);
+
+  font-size: 55px;
+
+}
+
+/* GLOSSY BUTTON */
+
+.btn-light {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+
+  background: linear-gradient(
+    135deg,
+    #FF963F,
+    #FF6B00 55%,
+    #E85A00
+  );
+
+  color: #FFFFFF;
+
+  white-space: nowrap;
+
+  padding: 14px 25px;
+  border-radius: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  font-weight: 700;
+
+  box-shadow:
+    0 6px 20px rgba(255, 107, 0, 0.25),
+    inset 0 1px 2px rgba(255, 255, 255, 0.5);
+
+  transition: all 0.35s ease;
+}
+
+/* BUTTON REFLECTION */
+
+.btn-light::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+  z-index: -1;
+}
+
+.btn-light:hover::before {
+  left: 150%;
+}
+
+.btn-light:hover {
+  background: linear-gradient(
+    135deg,
+    #FFFFFF,
+    #F0F0F0
+  );
+
+  color: #FF6B00;
+
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 25px rgba(255, 107, 0, 0.3),
+    inset 0 1px 3px #FFFFFF;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .cta-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 22px;
+    gap: 18px;
+  }
+
+  .rocket-icon {
+    width: 75px;
+    height: 75px;
+    font-size: 38px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+
+  .cta-content > p:last-child {
+    line-height: 1.7;
+  }
+
+  .btn-light {
+    margin-top: 5px;
+  }
+}
+
+
+
+/* FOOTER */
+
+footer {
+  background: var(--white);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1.1fr 1.2fr;
+  gap: 35px;
+  padding: 20px 0 40px;
+}
+
+.footer-brand,
+.footer-column {
+  padding-right: 20px;
+  border-right: 1px solid rgba(255, 107, 0, 0.2);
+}
+
+.contact-column {
+  border: none;
+}
+
+.footer-logo {
+  color: var(--black);
+}
+
+.footer-brand > p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.social-links {
+  display: flex;
+  gap: 13px;
+  margin-top: 22px;
+}
+
+.social-links a {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--orange);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: var(--orange);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.footer-column > a,
+.footer-column > p {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer-column > a:hover {
+  color: var(--orange);
+}
+
+.contact-column i {
+  color: var(--orange);
+  width: 23px;
+}
+
+.copyright {
+  background: var(--black);
+  color: white;
+  padding: 18px 0;
+}
+
+.copyright-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.copyright span,
+.copyright b {
+  color: var(--orange);
+}
+
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 950px) {
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .navbar {
+    padding: 10px 18px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-grid {
+    gap: 25px;
+  }
+
+  .stats-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 650px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .header {
+    top: 8px;
+  }
+
+  .navbar {
+    min-height: 62px;
+    border-radius: 15px;
+    padding: 8px 15px;
+  }
+
+  .logo {
+    font-size: 19px;
+    gap: 8px;
+  }
+
+  .logo img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    margin-right: 15px;
+  }
+
+  .nav-cta {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 10px 20px;
+    background: var(--black);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 14px 0;
+  }
+
+  .nav-links a.active::after {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 110px;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 13vw, 65px);
+  }
+
+  .hero-content > p {
+    font-size: 16px;
+  }
+
+  .hero-image {
+    height: 260px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 13px 17px;
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 37px;
+  }
+
+  .section-label span {
+    width: 35px;
+  }
+
+  .section-heading > p {
+    font-size: 14px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .service-card {
+    min-height: 165px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .approach-image {
+    height: 260px;
+  }
+
+  .stats-section {
+    grid-template-columns: 1fr 1fr;
+    padding: 20px 10px;
+    gap: 20px 5px;
+  }
+
+  .stat-item {
+    gap: 9px;
+    padding: 5px;
+    justify-content: flex-start;
+  }
+
+  .stat-item > i {
+    font-size: 25px;
+  }
+
+  .stat-item h3 {
+    font-size: 21px;
+  }
+
+  .stat-item p {
+    font-size: 10px;
+  }
+
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .stat-item:nth-child(3) {
+    border-right: 1px solid rgba(255, 107, 0, 0.6);
+  }
+
+  .cta-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 18px;
+    gap: 12px;
+  }
+
+  .rocket-icon {
+    height: 55px;
+    font-size: 40px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+  }
+
+  .footer-brand,
+  .footer-column {
+    padding-right: 8px;
+  }
+
+  .footer-column > a,
+  .footer-column > p {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .contact-column {
+    border-right: none;
+  }
+
+  .copyright-content {
+    flex-direction: column;
+    text-align: center;
+    font-size: 11px;
+  }
+
+}
+
+@media (max-width: 650px) {
+  .hero-image {
+    width: 110%;
+    margin-left: -5%;
+    height: 280px;
+
+    -webkit-mask-image:
+      linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+
+    mask-image:
+      linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+  }
+
+  .hero-image::after {
+    background: none;
+  }
+}
+
+
+/* =====================================
+   FINAL RESPONSIVE FIXES
+   Add this at the END of your stylesheet
+===================================== */
+
+/* Prevent grid children from forcing horizontal overflow */
+.hero,
+.approach-grid,
+.process-grid,
+.footer-grid {
+  min-width: 0;
+}
+
+.hero > *,
+.approach-grid > *,
+.process-item {
+  min-width: 0;
+}
+
+/* Keep the hero image responsive */
+.hero-image {
+  max-width: 100%;
+}
+
+.hero-image img {
+  display: block;
+}
+
+/* Tablet layout */
+@media (max-width: 950px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .approach-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* Mobile navbar and sections */
+@media (max-width: 650px) {
+  .header {
+    top: 8px;
+  }
+
+  .navbar {
+    gap: 8px;
+  }
+
+  /* The CTA was hidden by the max-width: 850px rule.
+     Show it on mobile and keep it compact. */
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .menu-toggle {
+    margin-left: auto;
+    margin-right: 4px;
+    flex-shrink: 0;
+  }
+
+  /* Keep the mobile dropdown hidden until toggled */
+  .nav-links {
+    display: none;
+    width: 100%;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    height: 260px;
+  }
+
+  .approach-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Center the fifth process card on its own row */
+  .process-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc(50% - 6px);
+    justify-self: center;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .logo {
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav-cta {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    font-size: 21px;
+    margin-right: 0;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-item:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
+
+/* =====================================
+   FINAL MOBILE NAVBAR FIX
+   Keep this block at the VERY END of style.css
+===================================== */
+@media (max-width: 850px) {
+  .header {
+    position: fixed;
+    top: 8px;
+    left: 0;
+    width: 100%;
+    padding: 0 4%;
+    z-index: 2000;
+  }
+
+  .navbar {
+    position: relative;
+    overflow: visible; /* Important: prevents clipping the dropdown */
+    min-height: 62px;
+    padding: 8px 15px;
+    gap: 10px;
+  }
+
+  .navbar::before,
+  .navbar::after {
+    pointer-events: none;
+  }
+
+  .logo {
+    font-size: 19px;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .logo img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-left: auto;
+    margin-right: 0;
+    flex-shrink: 0;
+    color: #fff;
+    background: rgba(255, 107, 0, 0.16);
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    border-radius: 12px;
+    font-size: 21px;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+  }
+
+  .menu-toggle:focus-visible,
+  .nav-links a:focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 4px;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 13px;
+    font-size: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: calc(100vh - 105px);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 18px;
+    margin: 0;
+    list-style: none;
+    background: rgba(25, 16, 10, 0.97);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.24);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    z-index: 2001;
+  }
+
+  .nav-links.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links li + li {
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 14px 5px;
+    color: rgba(255, 255, 255, 0.94);
+    font-size: 15px;
+  }
+
+  .nav-links a::after {
+    display: none;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: var(--orange);
+    text-shadow: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 7px 10px;
+    gap: 7px;
+  }
+
+  .logo {
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav-cta {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+    font-size: 19px;
+  }
+}
+
+/* ==============================
+   DIVINE DEVS - CONTACT PAGE
+================================ */
+
+/* Scroll reveal (only active when JS is on) */
+.js .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.in { opacity: 1; transform: none; }
+
+/* ---------- HERO ---------- */
+.page-hero {
+  position: relative; overflow: hidden;
+  padding: 150px 0 50px; text-align: center;
+  background: radial-gradient(circle at 50% 0%, rgba(255,107,0,.16), transparent 60%), var(--white);
+}
+.page-hero .eyebrow { justify-content: center; margin-bottom: 16px; }
+.page-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(46px, 7.5vw, 78px); line-height: 1.03; letter-spacing: -1.5px;
+}
+.page-hero h1 span { color: var(--orange); }
+.page-hero .hero-text { max-width: 640px; margin: 18px auto 0; font-size: 17px; line-height: 1.65; color: #4a3d34; }
+.page-hero::before, .page-hero::after {
+  content: ""; position: absolute; border-radius: 50%; pointer-events: none; filter: blur(90px);
+  background: var(--orange); opacity: .13; animation: drift 9s ease-in-out infinite alternate;
+}
+.page-hero::before { width: 320px; height: 320px; left: -90px; top: 120px; }
+.page-hero::after  { width: 260px; height: 260px; right: -70px; top: 40px; animation-delay: -4s; }
+@keyframes drift { to { transform: translate(40px, 30px) scale(1.15); } }
+
+.jump-bar { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 32px; }
+.jump-chip {
+  display: inline-flex; align-items: center; gap: 9px; padding: 10px 18px;
+  background: var(--cream); border: 1.5px solid rgba(255,107,0,.3); border-radius: 30px;
+  font-size: 13px; font-weight: 700; color: var(--brown); transition: .3s ease;
+}
+.jump-chip i { color: var(--orange); transition: .3s; }
+.jump-chip:hover {
+  background: linear-gradient(135deg, #FF8A32, var(--orange) 60%, #E85A00);
+  color: #fff; border-color: transparent; transform: translateY(-3px); box-shadow: 0 8px 20px rgba(255,107,0,.28);
+}
+.jump-chip:hover i { color: #fff; }
+
+/* ---------- INFO CARDS ---------- */
+.info-section { padding: 25px 0 70px; }
+.info-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.info-card {
+  display: block; text-align: center; padding: 32px 22px;
+  background: rgba(255,240,227,.7); border: 1px solid rgba(33,21,14,.1);
+  border-radius: var(--radius); box-shadow: var(--shadow); transition: .35s ease;
+}
+.info-card:hover { transform: translateY(-9px); border-color: var(--orange); box-shadow: 0 15px 35px rgba(255,107,0,.14); }
+.info-icon {
+  width: 64px; height: 64px; margin: 0 auto 16px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 26px; color: #fff;
+  background: linear-gradient(135deg, #FF8A26, var(--orange));
+  box-shadow: 0 8px 20px rgba(255,107,0,.3); transition: transform .4s ease;
+}
+.info-card:hover .info-icon { transform: rotate(-8deg) scale(1.08); }
+.info-card h3 { font-family: var(--font-heading); font-size: 21px; margin-bottom: 8px; }
+.info-main { font-size: 15px; font-weight: 700; color: var(--black); line-height: 1.45; margin-bottom: 6px; overflow-wrap: anywhere; }
+.info-sub { font-size: 13px; line-height: 1.6; color: #67584e; }
+
+/* ---------- FORM SECTION ---------- */
+.form-section {
+  padding: 85px 0;
+  background: linear-gradient(180deg, var(--white), var(--cream) 100%);
+  border-radius: 45px 45px 0 0;
+}
+.form-layout { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 45px; align-items: start; }
+
+.section-label.left { justify-content: flex-start; }
+.section-label.left span { width: 40px; }
+.form-title { font-family: var(--font-heading); font-size: clamp(34px, 4.5vw, 48px); line-height: 1.15; margin-bottom: 12px; }
+.form-title span { color: var(--orange); }
+.form-intro { font-size: 15px; line-height: 1.7; color: #5a4d44; margin-bottom: 26px; max-width: 560px; }
+
+.form-card {
+  position: relative; padding: 34px;
+  background: rgba(255,255,255,.85); border: 1px solid rgba(33,21,14,.1);
+  border-radius: 28px; box-shadow: 0 18px 45px rgba(33,21,14,.09);
+}
+.form-card::before {
+  content: ""; position: absolute; left: 34px; right: 34px; top: 0; height: 4px; border-radius: 0 0 6px 6px;
+  background: linear-gradient(90deg, var(--orange), #FF8A32);
+}
+
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field { margin-bottom: 18px; min-width: 0; }
+.field label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 700; color: var(--brown); }
+.field label b, .consent label b { color: var(--orange); }
+
+.field input, .field select, .field textarea {
+  width: 100%; padding: 13px 15px;
+  font: inherit; font-size: 14px; color: var(--black);
+  background: var(--cream);
+  border: 1.5px solid rgba(33,21,14,.12); border-radius: 14px;
+  transition: border-color .25s, box-shadow .25s, background .25s;
+}
+.field textarea { resize: vertical; min-height: 130px; line-height: 1.6; }
+.field input::placeholder, .field textarea::placeholder { color: #9a8b80; }
+.field input:hover, .field select:hover, .field textarea:hover { border-color: rgba(255,107,0,.5); }
+.field input:focus, .field select:focus, .field textarea:focus {
+  outline: none; background: #fff; border-color: var(--orange); box-shadow: 0 0 0 4px rgba(255,107,0,.15);
+}
+.field select {
+  appearance: none; -webkit-appearance: none; cursor: pointer; padding-right: 40px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23FF6B00' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat; background-position: right 13px center; background-size: 18px;
+}
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+.consent { display: flex; align-items: flex-start; gap: 12px; margin: 4px 0 24px; }
+.consent input { width: 18px; height: 18px; margin-top: 2px; flex-shrink: 0; accent-color: var(--orange); cursor: pointer; }
+.consent label { font-size: 13px; line-height: 1.6; color: #5a4d44; cursor: pointer; }
+
+.submit-btn { width: 100%; border: 0; cursor: pointer; padding: 16px 24px; font-size: 15px; }
+.submit-btn i { transition: transform .3s ease; }
+.submit-btn:hover i { transform: translate(4px, -4px); }
+.submit-btn:disabled { opacity: .75; cursor: wait; transform: none; }
+.submit-btn.sending i { animation: fly 1s ease-in-out infinite; }
+@keyframes fly { 50% { transform: translate(6px, -6px); opacity: .5; } }
+
+.form-error {
+  margin-top: 16px; padding: 13px 16px; border-radius: 12px;
+  background: #fff1ee; border: 1px solid #f3b9ad; color: #8a2e1c; font-size: 13px; line-height: 1.6;
+}
+.form-error[hidden], .form-success[hidden] { display: none; }
+.form-error a { font-weight: 700; text-decoration: underline; }
+
+.form-success { text-align: center; padding: 40px 10px; animation: pop .5s ease both; }
+.success-check {
+  width: 84px; height: 84px; margin: 0 auto 20px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 36px; color: #fff;
+  background: linear-gradient(135deg, #FF8A32, var(--orange));
+  box-shadow: 0 0 0 10px rgba(255,107,0,.12), 0 12px 30px rgba(255,107,0,.35);
+}
+.form-success h3 { font-family: var(--font-heading); font-size: 30px; margin-bottom: 10px; }
+.form-success p { max-width: 340px; margin: 0 auto 24px; font-size: 15px; line-height: 1.7; color: #5a4d44; }
+@keyframes pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: none; } }
+
+/* ---------- SIDEBAR ---------- */
+.side-col { position: sticky; top: 100px; display: grid; gap: 24px; }
+
+.call-card {
+  position: relative; overflow: hidden; text-align: center; color: #fff;
+  padding: 38px 28px; border-radius: 28px;
+  background: radial-gradient(circle at 25% 0%, rgba(255,107,0,.5), transparent 60%), linear-gradient(145deg, var(--brown), var(--black));
+  box-shadow: 0 18px 45px rgba(33,21,14,.25);
+}
+.call-rings { position: absolute; left: 50%; top: 66px; width: 0; height: 0; pointer-events: none; }
+.call-rings i {
+  position: absolute; width: 90px; height: 90px; margin: -45px 0 0 -45px; border-radius: 50%;
+  border: 1.5px solid rgba(255,107,0,.45); animation: ring 4.5s ease-out infinite;
+}
+.call-rings i:nth-child(2) { animation-delay: 2.2s; }
+@keyframes ring { 0% { transform: scale(.7); opacity: .9; } 100% { transform: scale(2.2); opacity: 0; } }
+.call-icon {
+  position: relative; width: 76px; height: 76px; margin: 0 auto 18px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 32px; color: #fff;
+  background: linear-gradient(135deg, #FF8A32, var(--orange) 60%, #E85A00);
+  border: 1px solid rgba(255,255,255,.4); box-shadow: 0 10px 28px rgba(255,107,0,.45);
+}
+.call-card h3 { position: relative; font-family: var(--font-heading); font-size: 24px; line-height: 1.25; margin-bottom: 10px; }
+.call-card p { position: relative; font-size: 14px; line-height: 1.7; color: rgba(255,255,255,.78); margin-bottom: 22px; }
+.call-card .btn { position: relative; width: 100%; }
+
+.next-card {
+  padding: 30px 28px; border-radius: 28px;
+  background: rgba(255,255,255,.85); border: 1px solid rgba(33,21,14,.1); box-shadow: var(--shadow);
+}
+.next-card h3 { font-family: var(--font-heading); font-size: 23px; margin-bottom: 22px; }
+.timeline { list-style: none; position: relative; }
+.timeline li { position: relative; display: flex; gap: 16px; padding-bottom: 24px; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li:not(:last-child)::before {
+  content: ""; position: absolute; left: 17px; top: 38px; bottom: 2px; width: 2px;
+  background: repeating-linear-gradient(to bottom, var(--orange) 0 5px, transparent 5px 10px);
+}
+.tl-dot {
+  width: 36px; height: 36px; flex-shrink: 0; border-radius: 50%;
+  display: grid; place-items: center; font-size: 14px; font-weight: 800; color: #fff;
+  background: linear-gradient(135deg, #FF8A32, var(--orange));
+  box-shadow: 0 0 0 5px rgba(255,107,0,.12);
+}
+.timeline strong { display: block; font-size: 15px; margin: 2px 0 3px; color: var(--black); }
+.timeline p { font-size: 13px; line-height: 1.5; color: #67584e; }
+
+/* ---------- OTHER WAYS ---------- */
+.ways-section { padding: 85px 0; background: var(--cream); }
+.ways-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.way-card {
+  text-align: center; padding: 30px 20px; background: var(--white);
+  border: 1px solid rgba(33,21,14,.1); border-radius: var(--radius); box-shadow: var(--shadow); transition: .35s ease;
+}
+.way-card:hover { transform: translateY(-9px); border-color: var(--orange); box-shadow: 0 15px 35px rgba(255,107,0,.14); }
+.way-card > i { font-size: 34px; color: var(--orange); margin-bottom: 14px; transition: transform .4s ease; }
+.way-card:hover > i { transform: scale(1.18) rotate(-6deg); }
+.way-card h3 { font-family: var(--font-heading); font-size: 21px; margin-bottom: 6px; }
+.way-card p { font-size: 13px; color: #67584e; margin-bottom: 18px; }
+.way-btn {
+  display: inline-block; max-width: 100%; padding: 9px 16px; border-radius: 30px;
+  border: 1.5px solid rgba(255,107,0,.4); background: var(--cream);
+  font-size: 12.5px; font-weight: 700; color: var(--brown); overflow-wrap: anywhere; transition: .3s ease;
+}
+.way-btn:hover { background: var(--orange); border-color: var(--orange); color: #fff; }
+
+/* ---------- FLOATING BUTTONS ---------- */
+.float-btns { position: fixed; right: 18px; bottom: 18px; z-index: 900; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.float-wa, .float-top {
+  width: 50px; height: 50px; border-radius: 50%; border: 0; cursor: pointer;
+  display: grid; place-items: center; font-size: 22px; color: #fff;
+  box-shadow: 0 8px 22px rgba(16,11,7,.25); transition: .3s ease;
+}
+.float-wa { background: #25D366; }
+.float-wa:hover { transform: translateY(-4px) scale(1.06); }
+.float-top { background: var(--brown); font-size: 17px; opacity: 0; visibility: hidden; transform: translateY(10px); }
+.float-top.show { opacity: 1; visibility: visible; transform: none; }
+.float-top:hover { background: var(--orange); }
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1050px) {
+  .info-grid, .ways-grid { grid-template-columns: repeat(2, 1fr); }
+  .form-layout { grid-template-columns: minmax(0, 1fr); }
+  .side-col { position: static; grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 700px) {
+  .page-hero { padding: 120px 0 36px; }
+  .page-hero .hero-text { font-size: 15px; }
+  .jump-chip { padding: 8px 14px; font-size: 12px; }
+  .info-section { padding: 10px 0 55px; }
+  .info-grid, .ways-grid { grid-template-columns: 1fr; gap: 16px; }
+  .form-section { padding: 60px 0; border-radius: 30px 30px 0 0; }
+  .form-card { padding: 26px 20px; border-radius: 22px; }
+  .form-card::before { left: 20px; right: 20px; }
+  .field-row { grid-template-columns: 1fr; gap: 0; }
+  .side-col { grid-template-columns: 1fr; }
+  .call-card, .next-card { border-radius: 22px; padding: 28px 22px; }
+  .ways-section { padding: 60px 0; }
+  .float-btns { right: 12px; bottom: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-hero::before, .page-hero::after, .call-rings i, .submit-btn.sending i { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+/* =====================================
+   NAVBAR POSITION
+   Desktop (above 850px): glass navbar stays at the TOP.
+   Phone & tablet (850px and below): glass navigation bar at the BOTTOM.
+   Keep this block at the VERY END of the stylesheet.
+===================================== */
+
+/* icons are only used in the bottom bar */
+.nav-links a > i { display: none; }
+
+@media (max-width: 850px) {
+
+  /* make room so the footer is not hidden behind the bar
+     (padding sits on the black strip so there is no white gap under it) */
+  .copyright {
+    padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .header,
+  .header.scrolled {
+    top: auto;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    padding: 0 max(4%, env(safe-area-inset-left, 0px)) 0 max(4%, env(safe-area-inset-right, 0px));
+  }
+
+  .navbar,
+  .header.scrolled .navbar {
+    width: min(560px, 100%);
+    margin-inline: auto;
+    min-height: 0;
+    padding: 8px;
+    gap: 0;
+    border-radius: 28px;
+    overflow: hidden;
+
+    /* liquid glass */
+    background:
+      linear-gradient(135deg,
+        rgba(255,255,255,0.26),
+        rgba(255,255,255,0.05) 45%,
+        rgba(255,255,255,0.14)),
+      rgba(33, 21, 14, 0.58);
+    -webkit-backdrop-filter: blur(26px) saturate(190%);
+    backdrop-filter: blur(26px) saturate(190%);
+    border: 1px solid rgba(255,255,255,0.32);
+    box-shadow:
+      0 14px 40px rgba(0,0,0,0.28),
+      0 2px 8px rgba(0,0,0,0.12),
+      inset 0 1.5px 1px rgba(255,255,255,0.45),
+      inset 0 -1px 1px rgba(255,255,255,0.12);
+  }
+
+  /* bottom bar shows only the page links */
+  .logo,
+  .menu-toggle,
+  .nav-cta { display: none; }
+
+  .nav-links {
+    position: static;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .nav-links li {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    border: 0;
+  }
+
+  .nav-links li + li { border-top: 0; }
+
+  .nav-links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    padding: 9px 2px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+    color: rgba(255,255,255,0.85);
+    text-shadow: none;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  .nav-links a > i {
+    display: block;
+    font-size: 19px;
+    margin: 0;
+    color: inherit;
+    transform: none;
+  }
+
+  .nav-links a::after,
+  .nav-links a.active::after { display: none; }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: var(--orange);
+    text-shadow: none;
+    background: rgba(255, 107, 0, 0.18);
+    box-shadow: inset 0 1px 1px rgba(255,255,255,0.25);
+  }
+
+  .desktop-only { display: none; }
+}
+
+@media (max-width: 380px) {
+  .navbar,
+  .header.scrolled .navbar { padding: 6px; border-radius: 24px; }
+  .nav-links a { font-size: 10px; padding: 8px 0; }
+  .nav-links a > i { font-size: 17px; }
+}
+
+/* PHONE / TABLET: no top bar, so the page starts higher; floating buttons sit above the bar */
+@media (max-width: 850px) {
+  html { scroll-padding-top: 24px; }
+  .page-hero { padding-top: 50px; }
+  .float-btns { bottom: calc(96px + env(safe-area-inset-bottom, 0px)); right: 12px; }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <noscript>
+    <iframe
+        name="formResponse"
+        id="formResponse"
+        style="display:none;"
+        title="Form submission response">
+    </iframe>  
+  </noscript>
+
+  <!-- NAVBAR (same as home page) -->
+  <header class="header">
+    <nav class="navbar container">
+
+      <a href="index.html#home" class="logo">
+        <img src="logo/4. icon white.png" alt="Divine Devs Logo">
+        <span>Divine Devs</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#home"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+        <li><a href="service.html"><i class="fa-solid fa-layer-group"></i><span>Services</span></a></li>
+        <li><a href="Portfolio.html"><i class="fa-solid fa-folder-open"></i><span>Projects</span></a></li>
+        <li><a href="index.html#approach"><i class="fa-solid fa-compass"></i><span><span class="desktop-only">Our </span>Approach</span></a></li>
+        <li><a href="contact.html" class="active" aria-current="page"><i class="fa-solid fa-envelope"></i><span>Contact</span></a></li>
+      </ul>
+
+      <a href="#start" class="nav-cta">
+        Request Quote <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="page-hero">
+      <div class="container">
+
+        <div class="eyebrow"><span></span>GET IN TOUCH<span></span></div>
+
+        <h1>Let's <span>Connect</span></h1>
+
+        <p class="hero-text">
+          Have a vision? Let's make it real.<br>
+          Get in touch with our experts for a free consultation and explore how we can bring your ideas to life.
+        </p>
+
+        <div class="jump-bar">
+          <a href="mailto:divinedevs06@gmail.com" class="jump-chip"><i class="fa-solid fa-envelope"></i>Email us</a>
+          <a href="tel:+919499943075" class="jump-chip"><i class="fa-solid fa-phone"></i>Call us</a>
+          <a href="https://wa.me/919499943075" target="_blank" rel="noopener noreferrer" class="jump-chip"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
+          <a href="https://calendly.com/divinedevs/30min" target="_blank" rel="noopener noreferrer" class="jump-chip"><i class="fa-regular fa-calendar-check"></i>Book a call</a>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT CARDS -->
+    <section class="info-section">
+      <div class="container info-grid">
+
+        <a href="mailto:divinedevs06@gmail.com" class="info-card reveal">
+          <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+          <h3>Email Us</h3>
+          <p class="info-main">divinedevs06@gmail.com</p>
+          <p class="info-sub">Drop us a line anytime</p>
+        </a>
+
+        <a href="tel:+919499943075" class="info-card reveal">
+          <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+          <h3>Call Us</h3>
+          <p class="info-main">+91 94999 43075</p>
+          <p class="info-sub">Mon-Fri 9AM-9PM IST<br>Sat-Sun 10AM-6PM IST</p>
+        </a>
+
+        <div class="info-card reveal">
+          <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <h3>Location</h3>
+          <p class="info-main">Iyyappanthangal, Chennai, Tamil Nadu, India - 600056</p>
+          <p class="info-sub">Working across time zones</p>
+        </div>
+
+        <div class="info-card reveal">
+          <div class="info-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h3>Response Time</h3>
+          <p class="info-main">Within 24 Hours</p>
+          <p class="info-sub">We're quick to respond</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- FORM + SIDEBAR -->
+    <section class="form-section" id="start">
+      <div class="container form-layout">
+
+        <!-- FORM -->
+        <div class="form-col reveal">
+
+          <div class="section-label left"><span></span>START A PROJECT</div>
+          <h2 class="form-title">Start Your <span>Project</span></h2>
+          <p class="form-intro">
+            Fill out the form below and we'll get back to you within 24 hours with a detailed proposal and next steps for your project.
+          </p>
+
+          <div class="form-card">
+
+            <form id="contactForm"
+              action="https://script.google.com/macros/s/AKfycbyWM3poYZ9r82ZVygnRJrOv-GPJ_QQl56-iFpd2Z9z-rJulkb0GJY3686g-inSz6Tst/exec"
+              method="POST"
+              target="formResponse">
+
+              <!-- spam trap: real visitors never see or fill this -->
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="trap" aria-hidden="true">
+              <input type="hidden" name="_subject" value="New project enquiry from divinedevs website">
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="name">Name <b>*</b></label>
+                  <input id="name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
                 </div>
-                <span class="text-xl font-heading font-bold ">Divine Devs</span>
-              </a>
-              <nav class="hidden md:flex items-center space-x-8">
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="index.html">Home<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="about.html">About<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="Portfolio.html">Portfolio<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="service.html">Services<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="contact.html">Contact<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-              </nav>
-              <div class="hidden md:flex items-center">
-                <a href="contact.html">
-                  <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium relative overflow-hidden text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 bg-gradient-hero hover:shadow-glow transition-all duration-300 group">
-                    Request Quote<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-                  </button>
-                </a>
+                <div class="field">
+                  <label for="email">Email <b>*</b></label>
+                  <input id="email" name="email" type="email" placeholder="your@email.com" autocomplete="email" required>
+                </div>
               </div>
 
-              <!-- Mobile Button -->
-              <div class="md:hidden">
-                <button id="menu-btn" class="relative h-10 w-10 flex items-center justify-center rounded-xl transition-all duration-300 hover:bg-primary/10">
-                  <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                  </svg>
-                  <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 absolute hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-                  </svg>
-                </button>
+              <div class="field-row">
+                <div class="field">
+                  <label for="phone">Phone</label>
+                  <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel">
+                </div>
+                <div class="field">
+                  <label for="service">Service Interested In <b>*</b></label>
+                  <select id="service" name="service" required>
+                    <option value="">Select a service</option>
+                    <option>Web Development</option>
+                    <option>E-commerce</option>
+                    <option>SEO / Marketing</option>
+                    <option>Digital Marketing</option>
+                    <option>Engineering Projects</option>
+                    <option>CAD Design</option>
+                    <option>3D Modelling</option>
+                    <option>Graphic Design</option>
+                    <option>Data Analytics</option>
+                    <option>Business Analytics</option>
+                    <option>Other</option>
+                  </select>
+                </div>
               </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label for="budget">Project Budget</label>
+                  <select id="budget" name="budget">
+                    <option value="">Select budget range</option>
+                    <option value="Under ₹50,000">Under ₹50,000</option>
+                    <option value="₹50,000 - ₹1,00,000">₹50,000 – ₹1,00,000</option>
+                    <option value="₹1,00,000 - ₹5,00,000">₹1,00,000 – ₹5,00,000</option>
+                    <option value="₹5,00,000 - ₹10,00,000">₹5,00,000 – ₹10,00,000</option>
+                    <option value="₹10,00,000+">₹10,00,000+</option>
+                    <option value="Let's discuss">Let's discuss</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="startDate">Preferred Start Date</label>
+                  <input id="startDate" name="startDate" type="date">
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="message">Project Details <b>*</b></label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your project goals, requirements, and any specific features you have in mind..." required></textarea>
+              </div>
+
+              <div class="consent">
+                <input type="checkbox" id="consent" name="consent" required>
+                <label for="consent">I agree to be contacted regarding my inquiry and understand that Divine Devs will use my information in accordance with their privacy policy. <b>*</b></label>
+              </div>
+
+              <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+                <span class="btn-text">Send Message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+              <p class="form-error" id="formError" role="alert" hidden>
+                Sorry, the message could not be sent. Please try again, or email us directly at
+                <a href="mailto:divinedevs06@gmail.com">divinedevs06@gmail.com</a>.
+              </p>
+
+            </form>
+
+            <!-- shown after a successful send -->
+            <div class="form-success" id="formSuccess" hidden>
+              <div class="success-check"><i class="fa-solid fa-check"></i></div>
+              <h3>Message sent!</h3>
+              <p>Thank you for reaching out. We'll email you within 24 hours with next steps.</p>
+              <a href="index.html#home" class="btn btn-outline">Back to Home</a>
             </div>
-          </div>
 
-          <!-- Mobile Menu -->
-          <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-4 px-6 py-4 bg-background border-t">
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="index.html">Home</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="about.html">About</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="Portfolio.html">Portfolio</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="service.html">Services</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="contact.html">Contact</a>
-            <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium relative overflow-hidden text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 bg-gradient-hero hover:shadow-glow transition-all duration-300 group" href="contact.html">
-              Request Quote<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+          </div>
+        </div>
+
+
+        <!-- SIDEBAR -->
+        <aside class="side-col reveal">
+
+          <div class="call-card">
+            <div class="call-rings"><i></i><i></i></div>
+            <div class="call-icon"><i class="fa-regular fa-calendar-check"></i></div>
+            <h3>Book a Free Discovery Call</h3>
+            <p>Prefer to talk? Schedule a 30-minute discovery call to discuss your project in detail.</p>
+            <a href="https://calendly.com/divinedevs/30min" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+              Schedule Call <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
-        </header>
 
-        <!-- Mobile Menu Script -->
-        <script>
-          const btn = document.getElementById("menu-btn");
-          const menu = document.getElementById("mobile-menu");
-          const menuIcon = document.getElementById("menu-icon");
-          const closeIcon = document.getElementById("close-icon");
-          btn.addEventListener("click", () => {
-            menu.classList.toggle("hidden");
-            menuIcon.classList.toggle("hidden");
-            closeIcon.classList.toggle("hidden");
-          });
-        </script>
-
-        <main class="flex-1">
-          <div class="pt-16">
-
-            <!-- Hero Section -->
-            <section class="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-background via-surface/50 to-background">
-              <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold mb-4 sm:mb-6">
-                  Let's <span class="gradient-text">Connect</span>
-                </h1>
-                <p class="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-6 sm:mb-8 px-4">
-                  Have a vision? Let's make it real.<br>
-                  Get in touch with our experts for a free consultation and explore how we can bring your ideas to life.
-                </p>
-              </div>
-            </section>
-
-            <!-- Contact Cards -->
-            <section class="py-12 sm:py-16 md:py-20">
-              <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8 mb-12 sm:mb-16 md:mb-20">
-
-                  <!-- Email Card -->
-                  <a href="mailto:divinedevs06@gmail.com" class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 text-center animate-slide-up block" style="animation-delay: 0.1s">
-                    <div class="p-8">
-                      <div class="mb-4 flex justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-6 w-6 text-primary"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-                      </div>
-                      <h3 class="font-heading font-semibold mb-2">Email Us</h3>
-                      <p class="text-foreground font-medium mb-1">divinedevs06@gmail.com</p>
-                      <p class="text-muted-foreground text-sm">Drop us a line anytime</p>
-                    </div>
-                  </a>
-
-                  <!-- Phone Card -->
-                  <a href="tel:+919499943075" class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 text-center animate-slide-up block" style="animation-delay: 0.1s">
-                    <div class="p-8">
-                      <div class="mb-4 flex justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-6 w-6 text-primary"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                      </div>
-                      <h3 class="font-heading font-semibold mb-2">Call Us</h3>
-                      <p class="text-foreground font-medium mb-1">+91 9499943075</p>
-                      <p class="text-muted-foreground text-sm">Mon-Fri 9AM-9PM IST</p>
-                      <p class="text-muted-foreground text-sm">Sat-Sun 10AM-6PM IST</p>
-                    </div>
-                  </a>
-
-                  <!-- Location Card -->
-                  <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 text-center animate-slide-up" style="animation-delay: 0.2s">
-                    <div class="p-8">
-                      <div class="mb-4 flex justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin h-6 w-6 text-primary"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                      </div>
-                      <h3 class="font-heading font-semibold mb-2">Location</h3>
-                      <p class="text-foreground font-medium mb-1">Iyyappanthangal, Chennai, Tamil Nadu, India - 600056.</p>
-                      <p class="text-muted-foreground text-sm">Working across time zones</p>
-                    </div>
-                  </div>
-
-                  <!-- Response Time Card -->
-                  <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 text-center animate-slide-up" style="animation-delay: 0.3s">
-                    <div class="p-8">
-                      <div class="mb-4 flex justify-center">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-6 w-6 text-primary"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-                      </div>
-                      <h3 class="font-heading font-semibold mb-2">Response Time</h3>
-                      <p class="text-foreground font-medium mb-1">Within 24 Hours</p>
-                      <p class="text-muted-foreground text-sm">We're quick to respond</p>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-            </section>
-
-            <!-- Start Your Project Form Section -->
-              <section class="py-12 sm:py-16 md:py-20 bg-surface/30">
-                <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-                  <div class="grid lg:grid-cols-2 gap-8 sm:gap-12 md:gap-16 items-start">
-
-                    <!-- Form Column -->
-                    <div class="animate-slide-up">
-                      <h2 class="text-2xl sm:text-3xl md:text-4xl font-heading font-bold mb-4 sm:mb-6">
-                        Start Your <span class="gradient-text">Project</span>
-                      </h2>
-                      <p class="text-sm sm:text-base text-muted-foreground mb-6 sm:mb-8">
-                        Fill out the form below and we'll get back to you within 24 hours with a detailed proposal and next steps for your project.
-                      </p>
-
-                      <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated">
-                        <div class="p-4 sm:p-6 md:p-8">
-
-                          <!-- ✅ Netlify Form -->
-                          <form
-                            action="https://formspree.io/f/xojykgje"
-                            method="POST"
-                          >
-                            <!-- Required hidden fields for Netlify -->
-                            <input type="hidden" name="form-name" value="contact" />
-
-                            <!-- Honeypot spam filter (hidden) -->
-                            <p style="display:none;">
-                              <label>Don't fill this out: <input name="bot-field" /></label>
-                            </p>
-
-                            <!-- Name & Email -->
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                              <div class="space-y-2">
-                                <label class="text-sm font-medium leading-none" for="name">Name *</label>
-                                <input
-                                  class="flex h-10 w-full rounded-md border-input bg-background px-3 py-2 text-base ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:text-sm glass border-0"
-                                  id="name"
-                                  name="name"
-                                  placeholder="Your full name"
-                                  required
-                                />
-                              </div>
-                              <div class="space-y-2">
-                                <label class="text-sm font-medium leading-none" for="email">Email *</label>
-                                <input
-                                  type="email"
-                                  class="flex h-10 w-full rounded-md border-input bg-background px-3 py-2 text-base ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:text-sm glass border-0"
-                                  id="email"
-                                  name="email"
-                                  placeholder="your@email.com"
-                                  required
-                                />
-                              </div>
-                            </div>
-
-                            <!-- Phone & Service -->
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                              <div class="space-y-2">
-                                <label class="text-sm font-medium leading-none" for="phone">Phone</label>
-                                <input
-                                  type="tel"
-                                  class="flex h-10 w-full rounded-md border-input bg-background px-3 py-2 text-base ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:text-sm glass border-0"
-                                  id="phone"
-                                  name="phone"
-                                  placeholder="+91 98765 43210"
-                                />
-                              </div>
-                              <div class="space-y-2">
-                                <label class="text-sm font-medium leading-none" for="service">Service Interested In *</label>
-                                <select
-                                  id="service"
-                                  name="service"
-                                  required
-                                  class="native-select flex h-10 w-full rounded-md border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 glass border-0"
-                                >
-                                  <option value="">Select a service</option>
-                                  <option value="Web Development">Web Development</option>
-                                  <option value="E-commerce">E-commerce</option>
-                                  <option value="SEO/Marketing">SEO / Marketing</option>
-                                  <option value="Digital Marketing">Digital Marketing</option>
-                                  <option value="Projects">Projects</option>
-                                  <option value="CAD Design ">CAD Design </option>
-                                  <option value=" 3D Modelling"> 3D Modelling</option>
-                                  <option value="Graphic Design">Graphic Design</option>
-                                  <option value="Data Analysts">Data Analysts </option>
-                                  <option value="Business Analysts">Business Analysts</option>
-                                  <option value="Other">Other</option>
-                                </select>
-                              </div>
-                            </div>
-
-                            <!-- Budget & Start Date -->
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                              <div class="space-y-2">
-                                <label class="text-sm font-medium leading-none" for="budget">Project Budget</label>
-                                <select
-                                  id="budget"
-                                  name="budget"
-                                  class="native-select flex h-10 w-full rounded-md border-input bg-background px-3 py-2 text-sm ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 glass border-0"
-                                >
-                                  <option value="">Select budget range</option>
-                                  <option value="Under ₹50,000">Under ₹50,000</option>
-                                  <option value="₹50,000 - ₹1,00,000">₹50,000 – ₹1,00,000</option>
-                                  <option value="₹1,00,000 - ₹5,00,000">₹1,00,000 – ₹5,00,000</option>
-                                  <option value="₹5,00,000 - ₹10,00,000">₹5,00,000 – ₹10,00,000</option>
-                                  <option value="₹10,00,000+">₹10,00,000+</option>
-                                  <option value="Let's discuss">Let's discuss</option>
-                                </select>
-                              </div>
-                              <div class="space-y-2">
-                                <label class="text-sm font-medium leading-none" for="startDate">Preferred Start Date</label>
-                                <input
-                                  type="date"
-                                  class="flex h-10 w-full rounded-md border-input bg-background px-3 py-2 text-base ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 md:text-sm glass border-0"
-                                  id="startDate"
-                                  name="startDate"
-                                />
-                              </div>
-                            </div>
-
-                            <!-- Project Details -->
-                            <div class="space-y-2">
-                              <label class="text-sm font-medium leading-none" for="message">Project Details *</label>
-                              <textarea
-                                class="flex min-h-[80px] w-full rounded-md border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 glass border-0 resize-none"
-                                id="message"
-                                name="message"
-                                placeholder="Tell us about your project goals, requirements, and any specific features you have in mind..."
-                                rows="4"
-                                required
-                              ></textarea>
-                            </div>
-                            <br>  
-
-                            <!-- Consent Checkbox -->
-                            <div class="flex items-start space-x-2">
-                              <input
-                                type="checkbox"
-                                id="consent"
-                                name="consent"
-                                required
-                                class="mt-1 h-4 w-4 shrink-0 rounded-sm border border-primary accent-primary"
-                              />
-                              <label class="font-medium text-sm text-muted-foreground" for="consent">
-                                I agree to be contacted regarding my inquiry and understand that Divine Devs will use my information in accordance with their privacy policy. *
-                              </label>
-                            </div>
-                            <Br>
-
-                            <!-- Submit Button -->
-                            <button
-                              type="submit"
-                              class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 relative overflow-hidden bg-gradient-hero text-background font-semibold hover:shadow-neon hover:scale-105 shadow-elevated neon-glow h-11 rounded-md px-8 w-full group"
-                            >
-                              Send Message
-                              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
-                            </button>
-                          </form>
-
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Sidebar Column -->
-                    <div class="animate-slide-up" style="animation-delay: 0.2s">
-                      <div class="sticky top-24">
-
-                        <!-- Book a Call -->
-                        <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated mb-8">
-                          <div class="p-8 text-center">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar h-12 w-12 text-primary mx-auto mb-4"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>
-                            <h3 class="text-xl font-heading font-semibold mb-4">Book a Free Discovery Call</h3>
-                            <p class="text-muted-foreground mb-6">Prefer to talk? Schedule a 30-minute discovery call to discuss your project in detail.</p>
-                            <a href="https://calendly.com/divinedevs/30min" target="_blank" rel="noopener noreferrer" class="block">
-                              <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium transition-all duration-300 relative overflow-hidden glass hover:glass-elevated hover:shadow-hologram border-0 backdrop-blur-xl h-10 px-4 py-2 w-full group">
-                                Schedule Call<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
-                              </button>
-                            </a>
-                          </div>
-                        </div>
-
-                        <!-- What Happens Next -->
-                        <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated">
-                          <div class="p-8">
-                            <h3 class="text-xl font-heading font-semibold mb-4">What Happens Next?</h3>
-                            <div class="space-y-4">
-                              <div class="flex items-start space-x-3">
-                                <div class="w-8 h-8 bg-gradient-hero rounded-full flex items-center justify-center text-sm font-bold text-background flex-shrink-0">1</div>
-                                <div>
-                                  <p class="font-medium">Initial Response</p>
-                                  <p class="text-sm text-muted-foreground">We'll email you within 24 hours</p>
-                                </div>
-                              </div>
-                              <div class="flex items-start space-x-3">
-                                <div class="w-8 h-8 bg-gradient-hero rounded-full flex items-center justify-center text-sm font-bold text-background flex-shrink-0">2</div>
-                                <div>
-                                  <p class="font-medium">Discovery Call</p>
-                                  <p class="text-sm text-muted-foreground">Detailed discussion about your needs</p>
-                                </div>
-                              </div>
-                              <div class="flex items-start space-x-3">
-                                <div class="w-8 h-8 bg-gradient-hero rounded-full flex items-center justify-center text-sm font-bold text-background flex-shrink-0">3</div>
-                                <div>
-                                  <p class="font-medium">Proposal</p>
-                                  <p class="text-sm text-muted-foreground">Custom proposal with timeline &amp; pricing</p>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-                        </div>
-
-                      </div>
-                    </div>
-
-                  </div>
-                </div>
-              </section>
-
-            <!-- Other Ways to Reach Us -->
-            <section class="py-12 sm:py-16 md:py-20">
-              <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <h2 class="text-2xl sm:text-3xl md:text-4xl font-heading font-bold mb-4 sm:mb-6">
-                  Other Ways to <span class="gradient-text">Reach Us</span>
-                </h2>
-                <p class="text-base sm:text-lg md:text-xl text-muted-foreground mb-8 sm:mb-10 md:mb-12 max-w-2xl mx-auto px-4">
-                  Choose the communication method that works best for you.
-                </p>
-                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8 max-w-4xl mx-auto">
-
-                  <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 p-6">
-                    <div class="text-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail h-8 w-8 text-primary mx-auto mb-4"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
-                      <h3 class="font-heading font-semibold mb-2">Direct Email</h3>
-                      <p class="text-muted-foreground text-sm mb-4">For detailed project discussions</p>
-                      <a href="mailto:divinedevs06@gmail.com" class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all duration-300 relative overflow-hidden border border-border/50 bg-background/50 backdrop-blur-sm hover:bg-primary/10 hover:border-primary/50 h-9 rounded-md px-3">
-                        divinedevs06@gmail.com
-                      </a>
-                    </div>
-                  </div>
-
-                  <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 p-6">
-                    <div class="text-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone h-8 w-8 text-primary mx-auto mb-4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                      <h3 class="font-heading font-semibold mb-2">Phone Call</h3>
-                      <p class="text-muted-foreground text-sm mb-4">Quick questions and consultations</p>
-                      <a href="tel:+919499943075" class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all duration-300 relative overflow-hidden border border-border/50 bg-background/50 backdrop-blur-sm hover:bg-primary/10 hover:border-primary/50 h-9 rounded-md px-3">
-                        +91 9499943075
-                      </a>
-                    </div>
-                  </div>
-
-                  <div class="rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-glow transition-all duration-300 p-6">
-                    <div class="text-center">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar h-8 w-8 text-primary mx-auto mb-4"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path></svg>
-                      <h3 class="font-heading font-semibold mb-2">Video Call</h3>
-                      <p class="text-muted-foreground text-sm mb-4">Face-to-face project planning</p>
-                      <a href="https://calendly.com/divinedevs/30min" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium transition-all duration-300 relative overflow-hidden border border-border/50 bg-background/50 backdrop-blur-sm hover:bg-primary/10 hover:border-primary/50 h-9 rounded-md px-3">
-                        Schedule Meeting
-                      </a>
-                    </div>
-                  </div>
-
-                </div>
-              </div>
-            </section>
-
+          <div class="next-card">
+            <h3>What Happens Next?</h3>
+            <ol class="timeline">
+              <li>
+                <span class="tl-dot">1</span>
+                <div><strong>Initial Response</strong><p>We'll email you within 24 hours</p></div>
+              </li>
+              <li>
+                <span class="tl-dot">2</span>
+                <div><strong>Discovery Call</strong><p>Detailed discussion about your needs</p></div>
+              </li>
+              <li>
+                <span class="tl-dot">3</span>
+                <div><strong>Proposal</strong><p>Custom proposal with timeline &amp; pricing</p></div>
+              </li>
+            </ol>
           </div>
-        </main>
 
-        <!-- Footer -->
-        <footer class="bg-surface border-t border-border/20">
-          <div
-            class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 md:py-16"
-          >
-            <div
-              class="glass-elevated rounded-xl sm:rounded-2xl p-6 sm:p-8 mb-10 sm:mb-12 md:mb-16 text-center"
-            >
-              <h2
-                class="text-2xl sm:text-3xl font-heading font-bold mb-3 sm:mb-4"
-              >
-                Got a product idea?
-                <span class="gradient-text">Let's build it.</span>
-              </h2>
-              <p
-                class="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 max-w-2xl mx-auto px-4"
-              >
-                Transform your vision into reality with our expert development
-                team. From MVP to enterprise-scale solutions.
-              </p>
-              <a href="contact.html"
-                ><button
-                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 relative overflow-hidden text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 w-full sm:w-auto bg-gradient-hero hover:shadow-glow transition-all duration-300 group"
-                >
-                  Request a Quote<svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="lucide lucide-arrow-right ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg></button
-              ></a>
-            </div>
-            <div
-              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8 sm:mb-12"
-            >
-              <div class="lg:col-span-1">
-                <a class="flex items-center space-x-2 mb-6" href="/"
-                  ><div
-                    class="w-8 h-8 black rounded-lg flex items-center justify-center"
-                  >
-                    <image src="logo/white logo.png" alt="Divine Devs Logo" class="w-10 h-15" />
-                  </div>
-                  <span class="text-xl font-heading font-bold "
-                    >Divine Devs</span
-                  ></a
-                >
-                <p class="text-muted-foreground mb-6">
-                  We are a creative startup delivering innovative digital and design solutions for modern businesses.
-                  We help transform ideas into powerful digital experiences that drive growth and 
-                  creativity.
-                </p>
-                <div class="space-y-3">
-                  <div class="flex items-center space-x-3 text-sm">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-mail h-4 w-4 text-primary"
-                    >
-                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                      <path
-                        d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
-                      ></path></svg><span>divinedevs06@gmail.com</span>
-                  </div>
-                  <div class="flex items-center space-x-3 text-sm">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-phone h-4 w-4 text-primary"
-                    >
-                      <path
-                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
-                      ></path></svg><span>+91 9499943075</span>
-                  </div>
-                  <div class="flex items-center space-x-3 text-sm">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-map-pin h-4 w-4 text-primary">
-                      <path
-                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
-                      ></path>
-                      <circle cx="12" cy="10" r="3"></circle></svg><span>
-                      Iyyappanthangal, Chennai, Tamil Nadu, India - 600056  
-                      </span
-                    >
-                  </div>
-                </div>
-              </div>
-              <div>
-                <h3 class="font-heading font-semibold mb-4">Services</h3>
-                <ul class="space-y-3">
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="1. Web Development.html"
-                      >Web Development</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="2. Digital Marketing.html"
-                      >Digital Marketing</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="3. Projects.html"
-                      >Projects</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="4. CAD Design & 3D Modelling.html"
-                      >CAD Design & 3D Modelling</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="5. Graphic Design.html"
-                      >Graphic Design</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="6. Data Analysts & Business Analysts.html"
-                      >Data Analysts & Business Analysts</a
-                    >
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="font-heading font-semibold mb-4">Company</h3>
-                <ul class="space-y-3">
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="about.html"
-                      >About Us</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="careers.html"
-                      >Careers</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="contact.html"
-                      >Contact</a
-                    >
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="font-heading font-semibold mb-4">Legal</h3>
-                <ul class="space-y-3">
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="privacy.html"
-                      >Privacy Policy</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="terms.html"
-                      >Terms of Service</a
-                    >
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div
-              class="border-t border-border/20 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
-            >
-              <p
-                class="text-muted-foreground text-xs sm:text-sm text-center md:text-left"
-              >
-                © 2026 Divine Devs. All rights reserved.
-              </p>
-              <div class="flex space-x-4 sm:space-x-6">
-                <a
-                  class="text-muted-foreground hover:text-primary text-sm transition-colors"
-                  href="privacy.html"
-                  >Privacy Policy</a
-                ><a
-                  class="text-muted-foreground hover:text-primary text-sm transition-colors"
-                  href="terms.html"
-                  >Terms</a
-                >
-              </div>
-            </div>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- OTHER WAYS TO REACH US -->
+    <section class="ways-section">
+      <div class="container">
+
+        <div class="section-heading">
+          <div class="section-label"><span></span>MORE OPTIONS<span></span></div>
+          <h2>Other Ways to <span>Reach Us</span></h2>
+          <p>Choose the communication method that works best for you.</p>
+        </div>
+
+        <div class="ways-grid">
+
+          <div class="way-card reveal">
+            <i class="fa-solid fa-envelope"></i>
+            <h3>Direct Email</h3>
+            <p>For detailed project discussions</p>
+            <a href="mailto:divinedevs06@gmail.com" class="way-btn">divinedevs06@gmail.com</a>
           </div>
-        </footer>
 
-          <!-- Floating Contact Buttons -->
-        <div style="position:fixed; bottom:20px; right:20px; display:flex; flex-direction:column; gap:10px; z-index:999;">
-
-          <!-- WhatsApp -->
-          <a href="https://wa.me/919499943075" target="_blank"
-            style="width:50px;height:50px;background:#25D366;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
-            <i class="fa-brands fa-whatsapp"></i>
-          </a>
-
-          <!-- Phone -->
-          <a href="tel:+919499943075"
-            style="width:50px;height:50px;background:#2563eb;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
+          <div class="way-card reveal">
             <i class="fa-solid fa-phone"></i>
-          </a>
+            <h3>Phone Call</h3>
+            <p>Quick questions and consultations</p>
+            <a href="tel:+919499943075" class="way-btn">+91 94999 43075</a>
+          </div>
 
-          <!-- Scroll Top -->
-          <button onclick="scrollToTop()"
-            style="width:50px;height:50px;background:#333;color:white;border:none;border-radius:50%;cursor:pointer;">
-            <i class="fa-solid fa-arrow-up"></i>
-          </button>
+          <div class="way-card reveal">
+            <i class="fa-brands fa-whatsapp"></i>
+            <h3>WhatsApp</h3>
+            <p>Message us for a fast reply</p>
+            <a href="https://wa.me/919499943075" target="_blank" rel="noopener noreferrer" class="way-btn">Chat on WhatsApp</a>
+          </div>
+
+          <div class="way-card reveal">
+            <i class="fa-solid fa-video"></i>
+            <h3>Video Call</h3>
+            <p>Face-to-face project planning</p>
+            <a href="https://calendly.com/divinedevs/30min" target="_blank" rel="noopener noreferrer" class="way-btn">Schedule Meeting</a>
+          </div>
 
         </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER (same as home page) -->
+  <footer>
+
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+
+        <a href="index.html#home" class="logo footer-logo">
+          <img src="logo/4. icon black.png" alt="Divine Devs">
+          <span>Divine Devs</span>
+        </a>
+
+        <p>Ideas. Innovation. Implementation.</p>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/divinedevs_off?avpt=MWkyYTl1MzlwZHlqeA==" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/divinedevs/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/919499943075" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/people/Divine-devs/61596247591802/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Services</a>
+        <a href="Portfolio.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Our Services</h3>
+        <a href="1. Web Development.html">Web Development</a>
+        <a href="2. Digital Marketing.html">Digital Marketing</a>
+        <a href="5. Graphic Design.html">Graphic Designs</a>
+        <a href="4. CAD Design & 3D Modelling.html">CAD Design & 3D Modelling</a>
+        <a href="3. Engineering Projects.html">Engineering Projects</a>
+        <a href="6. Business & Data Analytics.html">Business Analytics</a>
+      </div>
+
+
+      <div class="footer-column contact-column">
+        <h3>Get in Touch</h3>
+
+        <a href="mailto:divinedevs06@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          divinedevs06@gmail.com
+        </a>
+
+        <a href="tel:+919499943075">
+          <i class="fa-solid fa-phone"></i>
+          +91 94999 43075
+        </a>
+
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Iyyappanthangal, Chennai, Tamil Nadu, India - 600056
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="copyright">
+      <div class="container copyright-content">
+        <p>© 2026 Divine Devs. All rights reserved.</p>
+        <p>Designed with <span>♥</span> by <b>Divine Devs</b></p>
       </div>
     </div>
 
-        <script>
-        function scrollToTop(){
-        window.scrollTo({
-        top:0,
-        behavior:"smooth"
-        });
-        }
-        </script>
+  </footer>
 
-    <!-- Starry Mouse Trail Effect -->
-    <script>
-      document.addEventListener("mousemove", e => {
 
-      let star = document.createElement("div");
+  <!-- Floating buttons 
+  <div class="float-btns">
+    <a href="https://wa.me/919499943075" target="_blank" rel="noopener noreferrer" class="float-wa" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    <button type="button" class="float-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  </div> -->
 
-      star.style.position="fixed";
-      star.style.width="4px";
-      star.style.height="4px";
-      star.style.background="white";
-      star.style.borderRadius="50%";
-      star.style.pointerEvents="none";
-      star.style.boxShadow="0 0 10px cyan,0 0 20px purple";
+  <script>
+/* DIVINE DEVS - RESPONSIVE NAVIGATION */
 
-      star.style.left=e.clientX+"px";
-      star.style.top=e.clientY+"px";
+document.addEventListener("DOMContentLoaded", () => {
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+  const header = document.querySelector(".header");
 
-      document.body.appendChild(star);
+  if (!menuToggle || !navLinks) return;
 
-      setTimeout(()=>{
-      star.style.opacity="0";
-      star.style.transform="scale(2)";
-      star.style.transition="0.6s";
-      },10);
+  const menuIcon = menuToggle.querySelector("i");
 
-      setTimeout(()=>{
-      star.remove();
-      },600);
+  // Open and close the mobile menu
+  function setMenuOpen(isOpen) {
+    navLinks.classList.toggle("show", isOpen);
 
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+    if (menuIcon) {
+      menuIcon.classList.toggle("fa-bars", !isOpen);
+      menuIcon.classList.toggle("fa-xmark", isOpen);
+    }
+  }
+
+  // Mobile menu toggle button
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.contains("show");
+    setMenuOpen(!isOpen);
+  });
+
+  // Close menu after clicking a navigation link
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      setMenuOpen(false);
+
+      navLinks.querySelectorAll("a").forEach((item) => {
+        item.classList.remove("active");
       });
-    </script>
-    <!-- Correct Vite Entry Point -->
-  </body>
+
+      link.classList.add("active");
+    });
+  });
+
+  // Close menu when clicking outside the navbar
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".navbar")) {
+      setMenuOpen(false);
+    }
+  });
+
+  // Close menu using Escape key
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      setMenuOpen(false);
+      menuToggle.focus();
+    }
+  });
+
+  // Close mobile menu when switching to desktop screen
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 850) {
+      setMenuOpen(false);
+    }
+  });
+
+  // Sticky navbar scroll effect
+  function updateHeaderOnScroll() {
+    if (header) {
+      header.classList.toggle("scrolled", window.scrollY > 50);
+    }
+  }
+
+  updateHeaderOnScroll();
+
+  window.addEventListener("scroll", updateHeaderOnScroll, {
+    passive: true
+  });
+});
+
+/* CONTACT PAGE */
+(function () {
+  /* scroll reveal */
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) { entry.target.classList.add("in"); io.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    items.forEach(function (el, i) {
+      el.style.transitionDelay = (i % 4) * 90 + "ms";
+      io.observe(el);
+    });
+  } else {
+    items.forEach(function (el) { el.classList.add("in"); });
+  }
+
+  /* back-to-top button */
+  var toTop = document.getElementById("toTop");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      toTop.classList.toggle("show", window.scrollY > 400);
+    }, { passive: true });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  /* form */
+  var form = document.getElementById("contactForm");
+  if (!form) return;
+
+  var dateInput = document.getElementById("startDate");
+  if (dateInput) {
+    var d = new Date();
+    dateInput.min = d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+  }
+
+  var btn = document.getElementById("submitBtn");
+  var btnText = btn.querySelector(".btn-text");
+  var errorBox = document.getElementById("formError");
+  var success = document.getElementById("formSuccess");
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+
+    errorBox.hidden = true;
+    btn.disabled = true;
+    btn.classList.add("sending");
+    btnText.textContent = "Sending...";
+
+    fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { Accept: "application/json" }
+    })
+      .then(function (response) {
+        if (!response.ok) { throw new Error("Request failed"); }
+        form.reset();
+        form.hidden = true;
+        success.hidden = false;
+        success.scrollIntoView({ behavior: "smooth", block: "center" });
+        if (typeof gtag === "function") { gtag("event", "contact_form_submit"); }
+      })
+      .catch(function () {
+        errorBox.hidden = false;
+      })
+      .then(function () {
+        btn.disabled = false;
+        btn.classList.remove("sending");
+        btnText.textContent = "Send Message";
+      });
+  });
+})();
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const form = document.getElementById("contactForm");
+    const submitBtn = document.getElementById("submitBtn");
+    const formSuccess = document.getElementById("formSuccess");
+    const formError = document.getElementById("formError");
+
+    if (!form) return;
+
+    const originalButton = submitBtn.innerHTML;
+
+    let isSubmitting = false;
+
+    form.addEventListener("submit", function () {
+
+        if (isSubmitting) return;
+
+        isSubmitting = true;
+
+        formError.hidden = true;
+
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = `
+            <span>Sending...</span>
+            <i class="fa-solid fa-spinner fa-spin"></i>
+        `;
+
+    });
+
+    window.addEventListener("message", function (event) {
+
+        // Accept responses only from our submission iframe
+        const iframe = document.getElementById("formResponse");
+
+        if (!iframe || event.source !== iframe.contentWindow) {
+            return;
+        }
+
+        const response = event.data;
+
+        if (!response || response.type !== "divineDevsForm") {
+            return;
+        }
+
+        isSubmitting = false;
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalButton;
+
+        if (response.status === "success") {
+
+            form.hidden = true;
+            formSuccess.hidden = false;
+
+            form.reset();
+
+        } else {
+
+            formError.hidden = false;
+
+        }
+
+    });
+
+});
+
+  </script>
+
+</body>
 </html>

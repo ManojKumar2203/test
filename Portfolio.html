@@ -1,1173 +1,2987 @@
 <!DOCTYPE html>
-<html lang="en" class="dark" style="color-scheme: dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <script src="https://cdn.tailwindcss.com"></script>
-    <title>Our Portfolio | Divine Devs</title>
-    <link rel="shortcut icon" href="logo/white logo.png" type="image/x-icon">
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" crossorigin="" href="styles.css" />
+  <title>Our Portfolio | Divine Devs</title>
 
-    <style type="text/css">
-      /* ── Sonner toast styles (unchanged) ── */
-      :where(html[dir="ltr"]),:where([data-sonner-toaster][dir="ltr"]){--toast-icon-margin-start:-3px;--toast-icon-margin-end:4px;--toast-svg-margin-start:-1px;--toast-svg-margin-end:0px;--toast-button-margin-start:auto;--toast-button-margin-end:0;--toast-close-button-start:0;--toast-close-button-end:unset;--toast-close-button-transform:translate(-35%,-35%)}
-      :where(html[dir="rtl"]),:where([data-sonner-toaster][dir="rtl"]){--toast-icon-margin-start:4px;--toast-icon-margin-end:-3px;--toast-svg-margin-start:0px;--toast-svg-margin-end:-1px;--toast-button-margin-start:0;--toast-button-margin-end:auto;--toast-close-button-start:unset;--toast-close-button-end:0;--toast-close-button-transform:translate(35%,-35%)}
-      :where([data-sonner-toaster]){position:fixed;width:var(--width);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;--gray1:hsl(0,0%,99%);--gray2:hsl(0,0%,97.3%);--gray3:hsl(0,0%,95.1%);--gray4:hsl(0,0%,93%);--gray5:hsl(0,0%,90.9%);--gray6:hsl(0,0%,88.7%);--gray7:hsl(0,0%,85.8%);--gray8:hsl(0,0%,78%);--gray9:hsl(0,0%,56.1%);--gray10:hsl(0,0%,52.3%);--gray11:hsl(0,0%,43.5%);--gray12:hsl(0,0%,9%);--border-radius:8px;box-sizing:border-box;padding:0;margin:0;list-style:none;outline:none;z-index:999999999;transition:transform .4s ease}
+  <meta name="description" content="Explore websites and digital projects built by Divine Devs for businesses, institutes and startups.">
 
-      /* ── Filter bar ── */
-      .filter-btn {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        gap: 6px;
-        white-space: nowrap;
-        font-weight: 500;
-        font-size: 0.8rem;
-        padding: 0.45rem 1.1rem;
-        border-radius: 9999px;
-        border: 1px solid rgba(255,255,255,0.12);
-        background: rgba(255,255,255,0.04);
-        color: rgba(255,255,255,0.65);
-        cursor: pointer;
-        transition: all 0.25s ease;
-        position: relative;
-        overflow: hidden;
-        backdrop-filter: blur(6px);
-        letter-spacing: 0.01em;
-      }
-      .filter-btn::before {
-        content: '';
-        position: absolute;
-        inset: 0;
-        background: linear-gradient(135deg,rgba(139,92,246,0.15),rgba(59,130,246,0.15));
-        opacity: 0;
-        transition: opacity 0.25s ease;
-      }
-      .filter-btn:hover {
-        border-color: rgba(139,92,246,0.5);
-        color: rgba(255,255,255,0.95);
-        transform: translateY(-1px);
-        box-shadow: 0 4px 16px rgba(139,92,246,0.2);
-      }
-      .filter-btn:hover::before { opacity: 1; }
-      .filter-btn.active {
-        background: linear-gradient(135deg,#7c3aed,#2563eb);
-        border-color: transparent;
-        color: #fff;
-        box-shadow: 0 4px 20px rgba(124,58,237,0.45);
-        font-weight: 600;
-      }
-      .filter-btn.active::before { opacity: 0; }
-      .filter-bar-wrap {
-        background: rgba(255,255,255,0.03);
-        border-bottom: 1px solid rgba(255,255,255,0.07);
-        backdrop-filter: blur(12px);
-      }
-      @media (max-width:640px) {
-        .filter-btn { font-size:0.72rem; padding:0.35rem 0.85rem; }
-      }
+  <link rel="shortcut icon" href="logo/4. icon white.png" type="image/png">
 
-      /* ── PROJECT GRID — centred flex ── */
-      #projectContainer {
-        display: flex !important;
-        flex-wrap: wrap !important;
-        justify-content: center !important;
-        gap: 2rem !important;
-      }
-      /* Each tile (the <a>) is a flex child */
-      #projectContainer > a.project-tile {
-        width: calc(33.333% - 1.5rem) !important;
-        max-width: 384px !important;
-        min-width: 280px !important;
-        box-sizing: border-box !important;
-      }
-      #projectContainer > a.project-tile .project {
-        width: 100% !important;
-        max-width: 100% !important;
-      }
-      @media (max-width:1024px) {
-        #projectContainer > a.project-tile {
-          width: calc(50% - 1rem) !important;
-        }
-      }
-      @media (max-width:640px) {
-        #projectContainer > a.project-tile {
-          width: 100% !important;
-          min-width: unset !important;
-        }
-      }
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 
-      .project { transition: all 0.3s ease; }
-    </style>
-  </head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-  <body>
-    <div id="root">
-      <script>
-        !(function(){var d=document.documentElement,c=d.classList;c.remove("light","dark");d.style.colorScheme="dark";c.add("dark")})();
-      </script>
+  <style>
+/* ==============================
+   DIVINE DEVS - MAIN STYLESHEET
+================================ */
 
-      <div role="region" aria-label="Notifications (F8)" tabindex="-1" style="pointer-events:none">
-        <ol tabindex="-1" class="fixed top-0 z-[100] flex max-h-screen w-full flex-col-reverse p-4 sm:bottom-0 sm:right-0 sm:top-auto sm:flex-col md:max-w-[420px]"></ol>
+:root {
+  --white: #FFFFFF;
+  --brown: #21150E;
+  --black: #100B07;
+  --orange: #FF6B00;
+  --cream: #FFF0E3;
+
+  --font-main: "DM Sans", sans-serif;
+  --font-heading: "Playfair Display", serif;
+
+  --shadow: 0 8px 25px rgba(33, 21, 14, 0.08);
+  --radius: 22px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font-main);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: min(1200px, 92%);
+  margin: auto;
+}
+
+.section-padding {
+  padding: 85px 0;
+}
+
+
+
+/* =====================================
+   IPHONE LIQUID GLASS NAVBAR
+===================================== */
+.header {
+  position: fixed;
+  top: 15px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 0 2%;
+}
+
+
+/* MAIN GLASS */
+
+.navbar {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  min-height: 70px;
+  padding: 10px 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  color: var(--white);
+
+  /* Liquid glass material */
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.22),
+      rgba(255,255,255,0.04) 40%,
+      rgba(255,255,255,0.12) 75%,
+      rgba(255,255,255,0.02)
+    ),
+    rgba(33, 21, 14, 0.68);
+
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+
+  border: 1px solid rgba(255,255,255,0.30);
+  border-radius: 22px;
+
+  box-shadow:
+    0 12px 35px rgba(0,0,0,0.20),
+    0 3px 10px rgba(0,0,0,0.08),
+    inset 0 1.5px 1px rgba(255,255,255,0.45),
+    inset 0 -1px 1px rgba(255,255,255,0.10);
+
+  transition: all 0.4s ease;
+}
+
+/* REFLECTIVE GLASS HIGHLIGHT */
+
+.navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      115deg,
+      rgba(255,255,255,0.28) 0%,
+      rgba(255,255,255,0.08) 18%,
+      transparent 40%,
+      transparent 70%,
+      rgba(255,255,255,0.12) 100%
+    );
+
+  border-radius: inherit;
+}
+
+/* TOP GLOSSY EDGE */
+
+.navbar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  width: 84%;
+  height: 1px;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.8),
+    transparent
+  );
+
+  pointer-events: none;
+}
+
+
+/* Navbar scroll effect */
+
+.header {
+  transition: top 0.4s ease;
+}
+
+.header.scrolled {
+  top: 5px;
+}
+
+.header.scrolled .navbar {
+  background: rgba(16, 11, 7, 0.92);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+
+  border: 1px solid rgba(255, 107, 0, 0.25);
+
+  box-shadow:
+    0 8px 30px rgba(16, 11, 7, 0.2),
+    0 0 15px rgba(255, 107, 0, 0.08);
+}
+
+
+/* LOGO */
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 23px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.logo img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.logo b,
+.footer-logo b {
+  color: var(--orange);
+}
+
+/* NAVIGATION LINKS */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-links a {
+  position: relative;
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.88);
+  transition: all 0.3s ease;
+}
+
+/* ORANGE INTERACTION */
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--orange);
+  text-shadow: 0 0 12px rgba(255,107,0,0.45);
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -9px;
+  width: 0;
+  height: 2px;
+
+  background: var(--orange);
+  border-radius: 10px;
+
+  transform: translateX(-50%);
+  box-shadow: 0 0 10px rgba(255,107,0,0.65);
+
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
+}
+
+/* DROPDOWN */
+
+.dropdown i {
+  font-size: 10px;
+  margin-left: 4px;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover i {
+  transform: rotate(180deg);
+  color: var(--orange);
+}
+
+/* ORANGE GLOSSY CTA */
+
+.nav-cta {
+  position: relative;
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #FF8A32,
+    #FF6B00 55%,
+    #E85A00
+  );
+
+  color: #FFFFFF;
+  padding: 13px 23px;
+  border-radius: 30px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  border: 1px solid rgba(255,255,255,0.35);
+
+  box-shadow:
+    0 5px 15px rgba(255,107,0,0.25),
+    inset 0 1px 2px rgba(255,255,255,0.45);
+
+  transition: all 0.35s ease;
+}
+
+.nav-cta:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 8px 25px rgba(255,107,0,0.4),
+    inset 0 1px 3px rgba(255,255,255,0.5);
+}
+
+/* MOBILE TOGGLE */
+
+.menu-toggle {
+  display: none;
+  color: var(--orange);
+  background: none;
+  border: 0;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .header {
+    padding: 0 4%;
+  }
+
+  .navbar {
+    padding: 10px 18px;
+    min-height: 65px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 78px;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+
+    padding: 30px 20px;
+
+    background: rgba(33,21,14,0.88);
+    backdrop-filter: blur(30px) saturate(180%);
+    -webkit-backdrop-filter: blur(30px) saturate(180%);
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-12px);
+
+    transition: all 0.35s ease;
+  }
+
+  .nav-links.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+}
+
+
+
+/* HERO */
+
+.hero {
+  min-height: 590px;
+  padding-top: 125px;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+  overflow: hidden;
+}
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px 0;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.eyebrow span {
+  width: 38px;
+  height: 3px;
+  background: var(--orange);
+  border-radius: 5px;
+}
+
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(48px, 6vw, 76px);
+  line-height: 0.98;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: var(--orange);
+}
+
+.hero-content > p {
+  max-width: 430px;
+  font-size: 18px;
+  line-height: 1.55;
+  margin-top: 20px;
+  color: #302720;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 24px;
+  border-radius: 35px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: white;
+  box-shadow: 0 7px 18px rgba(255, 107, 0, 0.2);
+}
+
+.btn-primary:hover {
+  background: var(--brown);
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  border: 2px solid var(--black);
+  color: var(--black);
+}
+
+.btn-outline:hover {
+  background: var(--black);
+  color: white;
+}
+
+.btn-outline i {
+  font-size: 22px;
+}
+
+.hero-image {
+  position: relative;
+  height: 440px;
+  width: 115%;
+  margin-left: -5%;
+  overflow: hidden;
+  border-radius: 0;
+
+  -webkit-mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0,0,0,0.25) 12%,
+      rgba(0,0,0,0.8) 30%,
+      black 48%
+    );
+
+  mask-image:
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0,0,0,0.25) 12%,
+      rgba(0,0,0,0.8) 30%,
+      black 48%
+    );
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(to bottom,
+      var(--white) 0%,
+      transparent 16%,
+      transparent 82%,
+      var(--white) 100%
+    );
+}
+
+.hero-image::before {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: 5%;
+  top: 15%;
+
+  background: var(--orange);
+  filter: blur(130px);
+  opacity: 0.15;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.image-glow {
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border: 3px solid var(--orange);
+  border-radius: 50%;
+  right: -80px;
+  top: 50px;
+  opacity: 0.5;
+  transform: rotate(-20deg) scaleY(0.45);
+  pointer-events: none;
+}
+
+
+/* SECTION HEADING */
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 13px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.section-label span {
+  width: 80px;
+  height: 2px;
+  background: var(--orange);
+}
+
+.section-heading h2,
+.approach-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 46px);
+  line-height: 1.2;
+}
+
+.section-heading h2 span,
+.approach-content h2 span {
+  color: var(--orange);
+}
+
+.section-heading > p {
+  max-width: 560px;
+  margin: 8px auto 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+
+/* SERVICES */
+
+.services {
+  background: linear-gradient(
+    180deg,
+    var(--white),
+    var(--cream) 100%
+  );
+  border-radius: 45px 45px 0 0;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.service-card {
+  position: relative;
+  min-height: 180px;
+  padding: 25px;
+  background: rgba(255, 240, 227, 0.7);
+  border: 1px solid rgba(33, 21, 14, 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: 0.35s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-9px);
+  border-color: var(--orange);
+  box-shadow: 0 15px 35px rgba(255, 107, 0, 0.12);
+}
+
+.service-icon {
+  width: 58px;
+  height: 58px;
+  background: linear-gradient(135deg, #FF8A26, var(--orange));
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: white;
+  font-size: 25px;
+  margin-bottom: 13px;
+}
+
+.service-card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 200px;
+}
+
+.card-arrow {
+  position: absolute;
+  right: 17px;
+  bottom: 17px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.card-arrow:hover {
+  transform: rotate(-45deg);
+  background: var(--black);
+}
+
+
+
+/* APPROACH SECTION */
+
+.approach {
+  background: var(--white);
+  position: relative;
+  overflow: hidden;
+}
+
+/* PROCESS HEADING */
+
+.approach-heading {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 65px;
+}
+
+.approach-heading .small-heading {
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.approach-heading h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 55px);
+  margin: 12px 0;
+  color: var(--black);
+}
+
+.approach-heading h2 span {
+  color: var(--orange);
+}
+
+.approach-heading p {
+  color: #6b625b;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* PROCESS GRID */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  position: relative;
+  gap: 18px;
+  margin-bottom: 100px;
+}
+
+/* CONNECTING LINE */
+
+.process-grid::before {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: 9%;
+  width: 82%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--orange),
+    var(--brown),
+    var(--orange)
+  );
+  border-radius: 10px;
+}
+
+/* PROCESS ITEM */
+
+.process-item {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* PROCESS CIRCLE */
+
+.process-icon {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: var(--black);
+  border: 3px solid var(--orange);
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-shadow: 0 0 0 7px rgba(255, 107, 0, 0.08),
+              0 8px 25px rgba(33, 21, 14, 0.16);
+  transition: 0.35s ease;
+}
+
+.process-icon span {
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--orange);
+}
+
+.process-icon i {
+  font-size: 23px;
+}
+
+.process-item:hover .process-icon {
+  background: var(--orange);
+  color: var(--white);
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(255, 107, 0, 0.3);
+}
+
+.process-item:hover .process-icon span {
+  color: var(--white);
+}
+
+/* PROCESS CARDS */
+
+.process-card {
+  background: var(--cream);
+  border: 1px solid rgba(255, 107, 0, 0.12);
+  border-radius: 18px;
+  padding: 20px 14px;
+  min-height: 120px;
+  transition: 0.35s ease;
+}
+
+.process-card h3 {
+  font-size: 19px;
+  color: var(--black);
+  margin-bottom: 9px;
+}
+
+.process-card p {
+  color: #65584f;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.process-item:hover .process-card {
+  transform: translateY(-5px);
+  border-color: var(--orange);
+  box-shadow: 0 12px 30px rgba(33, 21, 14, 0.08);
+}
+
+/* ABOUT CONTENT GRID */
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 55px;
+  align-items: center;
+}
+
+.approach-content h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5vw, 52px);
+  margin: 12px 0;
+  color: var(--black);
+}
+
+.approach-content h2 span {
+  color: var(--orange);
+}
+
+.approach-content h3 {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 23px;
+  color: var(--brown);
+}
+
+.approach-list {
+  list-style: none;
+  margin-bottom: 25px;
+  padding: 0;
+}
+
+.approach-list li {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: var(--brown);
+}
+
+.approach-list i {
+  width: 25px;
+  height: 25px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--white);
+  background: var(--orange);
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+/* APPROACH IMAGE */
+
+.approach-image {
+  position: relative;
+  height: 370px;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 107, 0, 0.3);
+  box-shadow: 0 18px 45px rgba(33, 21, 14, 0.13);
+}
+
+.approach-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.approach-image:hover img {
+  transform: scale(1.05);
+}
+
+.approach-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(33, 21, 14, 0.18),
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .process-grid {
+    grid-template-columns: repeat(3, 1fr);
+    row-gap: 35px;
+  }
+
+  .process-grid::before {
+    display: none;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .approach-heading {
+    margin-bottom: 40px;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px 12px;
+    margin-bottom: 65px;
+  }
+
+  .process-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .process-card {
+    padding: 17px 10px;
+    min-height: 125px;
+  }
+
+  .process-card h3 {
+    font-size: 17px;
+  }
+
+  .process-card p {
+    font-size: 13px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .approach-image {
+    height: 270px;
+    border-radius: 20px;
+  }
+}
+
+
+
+/* STATS */
+
+.stats-section {
+  background: var(--cream);
+  border-radius: 20px;
+  padding: 22px 30px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 25px;
+}
+
+.stat-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  padding: 5px 12px;
+  border-right: 1px solid rgba(255, 107, 0, 0.6);
+}
+
+.stat-item:last-child {
+  border: none;
+}
+
+.stat-item > i {
+  color: var(--orange);
+  font-size: 36px;
+}
+
+.stat-item h3 {
+  font-size: 25px;
+}
+
+.stat-item p {
+  font-size: 12px;
+}
+
+
+/* PROJECTS */
+
+.projects {
+  background: #fffaf5;
+}
+
+.project-placeholder {
+  background: var(--cream);
+  border: 1px dashed rgba(255, 107, 0, 0.6);
+  border-radius: 22px;
+  text-align: center;
+  padding: 45px 20px;
+}
+
+.project-placeholder > i {
+  color: var(--orange);
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.project-placeholder h3 {
+  margin-bottom: 8px;
+}
+
+.project-placeholder p {
+  color: #67584e;
+  margin-bottom: 15px;
+}
+
+.text-link {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+
+
+
+
+
+/* =====================================
+   CTA - APPLE TRANSPARENT SILVER GLASS
+===================================== */
+
+.cta-section {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+
+  min-height: 165px;
+  padding: 30px 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+
+  margin-bottom: 40px;
+  border-radius: 25px;
+
+  /* Transparent Silver Glossy Glass */
+  background:
+    radial-gradient(
+      circle at 90% 100%,
+      rgba(255, 255, 255, 0.65),
+      transparent 40%
+    ),
+    linear-gradient(
+      120deg,
+      rgba(148, 143, 143, 0.827) 0%,
+      rgba(248, 250, 252, 0.48) 45%,
+      rgba(148, 143, 143, 0.827)100%
+    );
+
+  color: #252525;
+
+  backdrop-filter: blur(30px) saturate(190%);
+  -webkit-backdrop-filter: blur(30px) saturate(190%);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  box-shadow:
+    0 15px 40px rgba(50, 60, 75, 0.08),
+    0 0 30px rgba(255, 255, 255, 0.35),
+    inset 0 1px 3px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 3px rgba(167, 176, 188, 0.25);
+
+  transition: all 0.4s ease;
+}
+
+/* =====================================
+   GLASS REFLECTION
+===================================== */
+
+.cta-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+
+  background: linear-gradient(
+    115deg,
+    rgba(255, 255, 255, 0.75),
+    rgba(255, 255, 255, 0.25) 25%,
+    transparent 55%,
+    rgba(255, 255, 255, 0.35)
+  );
+}
+
+/* =====================================
+   SILVER GLOSSY LIGHT SWEEP
+===================================== */
+
+.cta-section::after {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: -40%;
+  width: 30%;
+  height: 300%;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.65),
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+
+  transform: rotate(25deg);
+  transition: left 0.9s ease;
+  pointer-events: none;
+}
+
+.cta-section:hover::after {
+  left: 120%;
+}
+
+/* =====================================
+   CTA CONTENT
+===================================== */
+
+.cta-content {
+  flex: 1;
+  position: relative;
+  z-index: 1;
+}
+
+.cta-content > p:first-child {
+  font-size: 14px;
+  color: var(--orange);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.cta-content h2 {
+  font-size: clamp(20px, 3vw, 25px);
+  color: #000000;
+  margin: 6px 0;
+  font-weight: 800;
+}
+
+.cta-content > p:last-child {
+  font-size: 13px;
+  color: #000000;
+}
+
+/* =====================================
+   HOVER EFFECT
+===================================== */
+
+.cta-section:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 20px 45px rgba(50, 60, 75, 0.12),
+    0 0 35px rgba(255, 255, 255, 0.5),
+    inset 0 1px 3px rgba(255, 255, 255, 1);
+}
+
+/* =====================================
+   MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 380px) {
+  .cta-section {
+    padding: 25px 18px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+}
+
+
+
+/* ROCKET ICON */
+
+.rocket-icon {
+
+  width: 100px;
+
+  height: 90px;
+
+  display: grid;
+
+  place-items: center;
+
+  color: var(--orange);
+
+  font-size: 55px;
+
+}
+
+/* GLOSSY BUTTON */
+
+.btn-light {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+
+  background: linear-gradient(
+    135deg,
+    #FF963F,
+    #FF6B00 55%,
+    #E85A00
+  );
+
+  color: #FFFFFF;
+
+  white-space: nowrap;
+
+  padding: 14px 25px;
+  border-radius: 30px;
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  font-weight: 700;
+
+  box-shadow:
+    0 6px 20px rgba(255, 107, 0, 0.25),
+    inset 0 1px 2px rgba(255, 255, 255, 0.5);
+
+  transition: all 0.35s ease;
+}
+
+/* BUTTON REFLECTION */
+
+.btn-light::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+
+  background: linear-gradient(
+    100deg,
+    transparent,
+    rgba(255, 255, 255, 0.4),
+    transparent
+  );
+
+  transform: skewX(-20deg);
+  transition: left 0.6s ease;
+  z-index: -1;
+}
+
+.btn-light:hover::before {
+  left: 150%;
+}
+
+.btn-light:hover {
+  background: linear-gradient(
+    135deg,
+    #FFFFFF,
+    #F0F0F0
+  );
+
+  color: #FF6B00;
+
+  transform: translateY(-4px);
+
+  box-shadow:
+    0 10px 25px rgba(255, 107, 0, 0.3),
+    inset 0 1px 3px #FFFFFF;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .cta-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 35px 22px;
+    gap: 18px;
+  }
+
+  .rocket-icon {
+    width: 75px;
+    height: 75px;
+    font-size: 38px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+
+  .cta-content > p:last-child {
+    line-height: 1.7;
+  }
+
+  .btn-light {
+    margin-top: 5px;
+  }
+}
+
+
+
+/* FOOTER */
+
+footer {
+  background: var(--white);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.8fr 1.1fr 1.2fr;
+  gap: 35px;
+  padding: 20px 0 40px;
+}
+
+.footer-brand,
+.footer-column {
+  padding-right: 20px;
+  border-right: 1px solid rgba(255, 107, 0, 0.2);
+}
+
+.contact-column {
+  border: none;
+}
+
+.footer-logo {
+  color: var(--black);
+}
+
+.footer-brand > p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.social-links {
+  display: flex;
+  gap: 13px;
+  margin-top: 22px;
+}
+
+.social-links a {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--orange);
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: var(--orange);
+  color: white;
+  transform: translateY(-3px);
+}
+
+.footer-column h3 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.footer-column > a,
+.footer-column > p {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+  transition: 0.3s;
+}
+
+.footer-column > a:hover {
+  color: var(--orange);
+}
+
+.contact-column i {
+  color: var(--orange);
+  width: 23px;
+}
+
+.copyright {
+  background: var(--black);
+  color: white;
+  padding: 18px 0;
+}
+
+.copyright-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 13px;
+}
+
+.copyright span,
+.copyright b {
+  color: var(--orange);
+}
+
+
+/* RESPONSIVE TABLET */
+
+@media (max-width: 950px) {
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .navbar {
+    padding: 10px 18px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .approach-grid {
+    gap: 25px;
+  }
+
+  .stats-section {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* RESPONSIVE MOBILE */
+
+@media (max-width: 650px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .section-padding {
+    padding: 60px 0;
+  }
+
+  .header {
+    top: 8px;
+  }
+
+  .navbar {
+    min-height: 62px;
+    border-radius: 15px;
+    padding: 8px 15px;
+  }
+
+  .logo {
+    font-size: 19px;
+    gap: 8px;
+  }
+
+  .logo img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .menu-toggle {
+    display: block;
+    margin-left: auto;
+    margin-right: 15px;
+  }
+
+  .nav-cta {
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding: 10px 20px;
+    background: var(--black);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 14px 0;
+  }
+
+  .nav-links a.active::after {
+    display: none;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 110px;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: clamp(48px, 13vw, 65px);
+  }
+
+  .hero-content > p {
+    font-size: 16px;
+  }
+
+  .hero-image {
+    height: 260px;
+  }
+
+  .hero-buttons {
+    gap: 10px;
+  }
+
+  .btn {
+    padding: 13px 17px;
+    font-size: 13px;
+  }
+
+  .section-heading h2 {
+    font-size: 37px;
+  }
+
+  .section-label span {
+    width: 35px;
+  }
+
+  .section-heading > p {
+    font-size: 14px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .service-card {
+    min-height: 165px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .approach-image {
+    height: 260px;
+  }
+
+  .stats-section {
+    grid-template-columns: 1fr 1fr;
+    padding: 20px 10px;
+    gap: 20px 5px;
+  }
+
+  .stat-item {
+    gap: 9px;
+    padding: 5px;
+    justify-content: flex-start;
+  }
+
+  .stat-item > i {
+    font-size: 25px;
+  }
+
+  .stat-item h3 {
+    font-size: 21px;
+  }
+
+  .stat-item p {
+    font-size: 10px;
+  }
+
+  .stat-item:nth-child(2) {
+    border-right: none;
+  }
+
+  .stat-item:nth-child(3) {
+    border-right: 1px solid rgba(255, 107, 0, 0.6);
+  }
+
+  .cta-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 30px 18px;
+    gap: 12px;
+  }
+
+  .rocket-icon {
+    height: 55px;
+    font-size: 40px;
+  }
+
+  .cta-content h2 {
+    font-size: 21px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 15px;
+  }
+
+  .footer-brand,
+  .footer-column {
+    padding-right: 8px;
+  }
+
+  .footer-column > a,
+  .footer-column > p {
+    font-size: 12px;
+    overflow-wrap: anywhere;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .contact-column {
+    border-right: none;
+  }
+
+  .copyright-content {
+    flex-direction: column;
+    text-align: center;
+    font-size: 11px;
+  }
+
+}
+
+@media (max-width: 650px) {
+  .hero-image {
+    width: 110%;
+    margin-left: -5%;
+    height: 280px;
+
+    -webkit-mask-image:
+      linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+
+    mask-image:
+      linear-gradient(to bottom, transparent 0%, black 15%, black 85%, transparent 100%);
+  }
+
+  .hero-image::after {
+    background: none;
+  }
+}
+
+
+/* =====================================
+   FINAL RESPONSIVE FIXES
+   Add this at the END of your stylesheet
+===================================== */
+
+/* Prevent grid children from forcing horizontal overflow */
+.hero,
+.approach-grid,
+.process-grid,
+.footer-grid {
+  min-width: 0;
+}
+
+.hero > *,
+.approach-grid > *,
+.process-item {
+  min-width: 0;
+}
+
+/* Keep the hero image responsive */
+.hero-image {
+  max-width: 100%;
+}
+
+.hero-image img {
+  display: block;
+}
+
+/* Tablet layout */
+@media (max-width: 950px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .approach-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/* Mobile navbar and sections */
+@media (max-width: 650px) {
+  .header {
+    top: 8px;
+  }
+
+  .navbar {
+    gap: 8px;
+  }
+
+  /* The CTA was hidden by the max-width: 850px rule.
+     Show it on mobile and keep it compact. */
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 12px;
+    font-size: 11px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .menu-toggle {
+    margin-left: auto;
+    margin-right: 4px;
+    flex-shrink: 0;
+  }
+
+  /* Keep the mobile dropdown hidden until toggled */
+  .nav-links {
+    display: none;
+    width: 100%;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-image {
+    width: 100%;
+    max-width: 100%;
+    margin-left: 0;
+    height: 260px;
+  }
+
+  .approach-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* Center the fifth process card on its own row */
+  .process-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    width: calc(50% - 6px);
+    justify-self: center;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+  .logo {
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav-cta {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    font-size: 21px;
+    margin-right: 0;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-item:last-child:nth-child(odd) {
+    grid-column: auto;
+    width: 100%;
+  }
+}
+
+
+/* =====================================
+   FINAL MOBILE NAVBAR FIX
+   Keep this block at the VERY END of style.css
+===================================== */
+@media (max-width: 850px) {
+  .header {
+    position: fixed;
+    top: 8px;
+    left: 0;
+    width: 100%;
+    padding: 0 4%;
+    z-index: 2000;
+  }
+
+  .navbar {
+    position: relative;
+    overflow: visible; /* Important: prevents clipping the dropdown */
+    min-height: 62px;
+    padding: 8px 15px;
+    gap: 10px;
+  }
+
+  .navbar::before,
+  .navbar::after {
+    pointer-events: none;
+  }
+
+  .logo {
+    font-size: 19px;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .logo img {
+    width: 35px;
+    height: 35px;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    margin-left: auto;
+    margin-right: 0;
+    flex-shrink: 0;
+    color: #fff;
+    background: rgba(255, 107, 0, 0.16);
+    border: 1px solid rgba(255, 107, 0, 0.45);
+    border-radius: 12px;
+    font-size: 21px;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+  }
+
+  .menu-toggle:focus-visible,
+  .nav-links a:focus-visible {
+    outline: 2px solid var(--orange);
+    outline-offset: 4px;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 13px;
+    font-size: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-height: calc(100vh - 105px);
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 10px 18px;
+    margin: 0;
+    list-style: none;
+    background: rgba(25, 16, 10, 0.97);
+    -webkit-backdrop-filter: blur(24px) saturate(160%);
+    backdrop-filter: blur(24px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.24);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    z-index: 2001;
+  }
+
+  .nav-links.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    width: 100%;
+  }
+
+  .nav-links li + li {
+    border-top: 1px solid rgba(255, 255, 255, 0.09);
+  }
+
+  .nav-links a {
+    display: block;
+    width: 100%;
+    padding: 14px 5px;
+    color: rgba(255, 255, 255, 0.94);
+    font-size: 15px;
+  }
+
+  .nav-links a::after {
+    display: none;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: var(--orange);
+    text-shadow: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .navbar {
+    padding: 7px 10px;
+    gap: 7px;
+  }
+
+  .logo {
+    font-size: 16px;
+    gap: 6px;
+  }
+
+  .logo img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .nav-cta {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    width: 38px;
+    height: 38px;
+    font-size: 19px;
+  }
+}
+
+/* ==============================
+   DIVINE DEVS - PORTFOLIO PAGE
+   Loaded AFTER style.css. Uses the same colors and fonts.
+================================ */
+
+
+/* ---------- PAGE HERO ---------- */
+
+.page-hero {
+  padding: 150px 0 45px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255, 107, 0, 0.14), transparent 60%),
+    var(--white);
+}
+
+.page-hero .eyebrow {
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.page-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(44px, 7vw, 72px);
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+}
+
+.page-hero h1 span {
+  color: var(--orange);
+}
+
+.page-hero > .container > p {
+  max-width: 620px;
+  margin: 18px auto 0;
+  font-size: 17px;
+  line-height: 1.65;
+  color: #4a3d34;
+}
+
+
+/* ---------- FILTER BUTTONS ---------- */
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+.filter-btn {
+  padding: 10px 22px;
+  border-radius: 30px;
+  border: 1.5px solid rgba(255, 107, 0, 0.35);
+  background: var(--cream);
+  color: var(--brown);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filter-btn:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+  transform: translateY(-2px);
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #FF8A32, var(--orange) 60%, #E85A00);
+  border-color: transparent;
+  color: var(--white);
+  box-shadow: 0 6px 18px rgba(255, 107, 0, 0.3);
+}
+
+
+/* ---------- PROJECT GRID ---------- */
+
+.portfolio {
+  padding: 40px 0 85px;
+}
+
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* keeps the last row centered */
+  gap: 24px;
+}
+
+.project-card {
+  width: calc(33.333% - 16px);
+  min-width: 290px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  background: rgba(255, 240, 227, 0.7);
+  border: 1px solid rgba(33, 21, 14, 0.1);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+
+  transition: 0.35s ease;
+  animation: cardIn 0.5s ease both;
+}
+
+.project-card:hover {
+  transform: translateY(-9px);
+  border-color: var(--orange);
+  box-shadow: 0 15px 35px rgba(255, 107, 0, 0.14);
+}
+
+.project-card.hide {
+  display: none;
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Thumbnail */
+
+.project-thumb {
+  position: relative;
+  display: block;
+  height: 210px;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--brown), var(--orange)); /* shows if image fails */
+}
+
+.project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.project-card:hover .project-thumb img {
+  transform: scale(1.08);
+}
+
+.project-thumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(16, 11, 7, 0.55), transparent 55%);
+  pointer-events: none;
+}
+
+.project-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+  padding: 6px 14px;
+  border-radius: 30px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(255, 107, 0, 0.35);
+}
+
+.project-visit {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--brown);
+  font-size: 13px;
+  transition: 0.3s ease;
+}
+
+.project-card:hover .project-visit {
+  background: var(--orange);
+  color: var(--white);
+  transform: rotate(45deg);
+}
+
+
+/* Card body */
+
+.project-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+}
+
+.project-body h3 {
+  font-family: var(--font-heading);
+  font-size: 23px;
+  margin-bottom: 8px;
+  color: var(--black);
+}
+
+.project-body > p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4a3d34;
+  margin-bottom: 14px;
+}
+
+.project-points {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.project-points li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--brown);
+  margin-bottom: 7px;
+}
+
+.project-points li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--orange);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.project-tags span {
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: var(--white);
+  border: 1px solid rgba(255, 107, 0, 0.3);
+  color: var(--brown);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.project-link {
+  margin-top: auto; /* pushes the link to the bottom so all cards line up */
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--orange);
+  font-size: 14px;
+  font-weight: 700;
+  transition: gap 0.3s ease;
+}
+
+.project-card:hover .project-link {
+  gap: 14px;
+}
+
+
+/* Empty state when a filter has no projects */
+
+.no-results {
+  display: none;
+  text-align: center;
+  padding: 50px 20px;
+  background: var(--cream);
+  border: 1px dashed rgba(255, 107, 0, 0.6);
+  border-radius: var(--radius);
+  color: #67584e;
+}
+
+.no-results.show {
+  display: block;
+}
+
+.no-results i {
+  display: block;
+  font-size: 36px;
+  color: var(--orange);
+  margin-bottom: 12px;
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 1000px) {
+  .project-card {
+    width: calc(50% - 12px);
+  }
+}
+
+@media (max-width: 650px) {
+  .page-hero {
+    padding: 120px 0 30px;
+  }
+
+  .page-hero > .container > p {
+    font-size: 15px;
+  }
+
+  .filter-btn {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+
+  .project-card {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .project-thumb {
+    height: 190px;
+  }
+}
+
+/* =====================================
+   NAVBAR POSITION
+   Desktop (above 850px): glass navbar stays at the TOP.
+   Phone & tablet (850px and below): glass navigation bar at the BOTTOM.
+   Keep this block at the VERY END of the stylesheet.
+===================================== */
+
+/* icons are only used in the bottom bar */
+.nav-links a > i { display: none; }
+
+@media (max-width: 850px) {
+
+  /* make room so the footer is not hidden behind the bar
+     (padding sits on the black strip so there is no white gap under it) */
+  .copyright {
+    padding-bottom: calc(100px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .header,
+  .header.scrolled {
+    top: auto;
+    bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+    padding: 0 max(4%, env(safe-area-inset-left, 0px)) 0 max(4%, env(safe-area-inset-right, 0px));
+  }
+
+  .navbar,
+  .header.scrolled .navbar {
+    width: min(560px, 100%);
+    margin-inline: auto;
+    min-height: 0;
+    padding: 8px;
+    gap: 0;
+    border-radius: 28px;
+    overflow: hidden;
+
+    /* liquid glass */
+    background:
+      linear-gradient(135deg,
+        rgba(255,255,255,0.26),
+        rgba(255,255,255,0.05) 45%,
+        rgba(255,255,255,0.14)),
+      rgba(33, 21, 14, 0.58);
+    -webkit-backdrop-filter: blur(26px) saturate(190%);
+    backdrop-filter: blur(26px) saturate(190%);
+    border: 1px solid rgba(255,255,255,0.32);
+    box-shadow:
+      0 14px 40px rgba(0,0,0,0.28),
+      0 2px 8px rgba(0,0,0,0.12),
+      inset 0 1.5px 1px rgba(255,255,255,0.45),
+      inset 0 -1px 1px rgba(255,255,255,0.12);
+  }
+
+  /* bottom bar shows only the page links */
+  .logo,
+  .menu-toggle,
+  .nav-cta { display: none; }
+
+  .nav-links {
+    position: static;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: none;
+  }
+
+  .nav-links li {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+    border: 0;
+  }
+
+  .nav-links li + li { border-top: 0; }
+
+  .nav-links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    width: 100%;
+    padding: 9px 2px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.1;
+    white-space: nowrap;
+    color: rgba(255,255,255,0.85);
+    text-shadow: none;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  .nav-links a > i {
+    display: block;
+    font-size: 19px;
+    margin: 0;
+    color: inherit;
+    transform: none;
+  }
+
+  .nav-links a::after,
+  .nav-links a.active::after { display: none; }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    color: var(--orange);
+    text-shadow: none;
+    background: rgba(255, 107, 0, 0.18);
+    box-shadow: inset 0 1px 1px rgba(255,255,255,0.25);
+  }
+
+  .desktop-only { display: none; }
+}
+
+@media (max-width: 380px) {
+  .navbar,
+  .header.scrolled .navbar { padding: 6px; border-radius: 24px; }
+  .nav-links a { font-size: 10px; padding: 8px 0; }
+  .nav-links a > i { font-size: 17px; }
+}
+
+/* PHONE / TABLET: no top bar, so the page starts higher */
+@media (max-width: 850px) {
+  html { scroll-padding-top: 24px; }
+  .page-hero { padding-top: 50px; }
+}
+
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR (same as home page) -->
+  <header class="header">
+    <nav class="navbar container">
+
+      <a href="index.html#home" class="logo">
+        <img src="logo/4. icon white.png" alt="Divine Devs Logo">
+        <span>Divine Devs</span>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="navLinks" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#home"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
+        <li><a href="service.html"><i class="fa-solid fa-layer-group"></i><span>Services</span></a></li>
+        <li><a href="Portfolio.html" class="active" aria-current="page"><i class="fa-solid fa-folder-open"></i><span>Projects</span></a></li>
+        <li><a href="index.html#approach"><i class="fa-solid fa-compass"></i><span><span class="desktop-only">Our </span>Approach</span></a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i><span>Contact</span></a></li>
+      </ul>
+
+      <a href="contact.html" class="nav-cta">
+        Let's Talk <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+
+        <div class="eyebrow">
+          <span></span>
+          OUR WORK
+          <span></span>
+        </div>
+
+        <h1>Our <span>Portfolio</span></h1>
+
+        <p>
+          Selected projects showcasing design, development and real results
+          for businesses across different industries.
+        </p>
+
+        <!-- Filter buttons: data-filter must match a card's data-category -->
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+          <button type="button" class="filter-btn" data-filter="education">Education</button>
+          <button type="button" class="filter-btn" data-filter="business">Business</button>
+          <button type="button" class="filter-btn" data-filter="static">Static Websites</button>
+        </div>
+
       </div>
-      <section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section>
+    </section>
 
-      <div class="min-h-screen flex flex-col relative">
 
-        <!-- ══ HEADER ══ -->
-        <header class="sticky top-0 z-50 glass-elevated border-b border-border/20">
-          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center h-16">
-              <a class="flex items-center space-x-2 group" href="/">
-                <div class="w-8 h-8 black rounded-lg flex items-center justify-center group-hover:animate-pulse-glow transition-all">
-                  <image src="logo/white logo.png" alt="Divine Devs Logo" class="w-10 h-15" />
-                </div>
-                <span class="text-xl font-heading font-bold ">Divine Devs</span>
-              </a>
-              <nav class="hidden md:flex items-center space-x-8">
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="index.html">Home<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="about.html">About<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="Portfolio.html">Portfolio<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="service.html">Services<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-                <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium relative group" href="contact.html">Contact<span class="absolute inset-x-0 bottom-0 h-0.5 bg-gradient-primary scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></span></a>
-              </nav>
-              <div class="hidden md:flex items-center">
-                <a href="contact.html">
-                  <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 relative overflow-hidden text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 bg-gradient-hero hover:shadow-glow transition-all duration-300 group">
-                    Request Quote
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                  </button>
-                </a>
-              </div>
-              <!-- Mobile Button -->
-              <div class="md:hidden">
-                <button id="menu-btn" class="relative h-10 w-10 flex items-center justify-center rounded-xl transition-all duration-300 hover:bg-primary/10">
-                  <svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 transition-all duration-300" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-                  <svg id="close-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 absolute hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-                </button>
-              </div>
+    <!-- PROJECT GRID -->
+    <section class="portfolio">
+      <div class="container">
+
+        <div class="project-grid" id="projectGrid">
+
+        <!-- 1. Area Property -->
+        <article class="project-card" data-category="business">
+          <a href="https://areapropertyms.com/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open Area Property">
+            <img src="https://images.unsplash.com/photo-1543033900-bc8b0bddbefa?auto=format&fit=crop&w=1200&q=85" alt="Area Property real estate website" loading="lazy">
+            <span class="project-badge">Real Estate</span>
+            <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+          </a>
+
+          <div class="project-body">
+            <h3>Area Property</h3>
+
+            <p>Connecting people with the right properties through trusted real estate solutions, property sales, and rental services.</p>
+
+            <ul class="project-points">
+              <li>Discover residential and commercial properties</li>
+              <li>Explore property sales, rentals and real estate opportunities</li>
+            </ul>
+
+            <div class="project-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Database</span>
             </div>
-          </div>
-          <!-- Mobile Menu -->
-          <div id="mobile-menu" class="hidden md:hidden flex flex-col space-y-4 px-6 py-4 bg-background border-t">
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="index.html">Home</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="about.html">About</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="Portfolio.html">Portfolio</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="service.html">Services</a>
-            <a class="text-foreground hover:text-primary transition-colors duration-200 font-medium" href="contact.html">Contact</a>
-            <a class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-xl text-sm font-medium relative overflow-hidden text-primary-foreground hover:bg-primary/90 h-10 px-4 py-2 bg-gradient-hero hover:shadow-glow transition-all duration-300 group" href="contact.html">
-              Request Quote
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+
+            <a href="https://areapropertyms.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+              Open Project <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
-        </header>
+        </article>
 
-          <!-- Script -->
-            <script>
-            const btn = document.getElementById("menu-btn");
-            const menu = document.getElementById("mobile-menu");
-            const menuIcon = document.getElementById("menu-icon");
-            const closeIcon = document.getElementById("close-icon");
 
-            btn.addEventListener("click", () => {
-              menu.classList.toggle("hidden");
-
-              // Toggle icons properly
-              menuIcon.classList.toggle("hidden");
-              closeIcon.classList.toggle("hidden");
-            });
-            </script>
-
-            <br>
-            <section class="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-background via-surface/50 to-background">
-              <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                <br><br>
-                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-heading font-bold mb-4 sm:mb-6">
-                  Our <span class="gradient-text">Portfolio</span>
-                </h1>
-                <p class="text-base sm:text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-6 sm:mb-8 px-4">
-                  Selected projects showcasing product strategy, engineering craft, UX design and measurable results across 
-                  various industries.
-                </p>
+          <!-- 1. Netgene Technologies -->
+          <article class="project-card" data-category="business">
+            <a href="https://netgenetechnologies.com/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open Netgene Technologies">
+              <img src="https://i.pinimg.com/736x/75/08/e3/7508e3990857d8ab2c6b83d89bf7eda1.jpg" alt="Netgene Technologies website" loading="lazy">
+              <span class="project-badge">Business</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>Netgene Technologies</h3>
+              <p>Modern IT solutions for digital transformation and business technology.</p>
+              <ul class="project-points">
+                <li>Transforming ideas into scalable tech solutions</li>
+                <li>Driving growth through smart digital strategies</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
               </div>
-            </section>
-
-            <br><br>
-
-            <!-- Filter Buttons -->
-            <style>
-              .filter-btn {
-                display: inline-flex;
-                align-items: center;
-                justify-content: center;
-                gap: 6px;
-                white-space: nowrap;
-                font-weight: 500;
-                font-size: 0.8rem;
-                padding: 0.45rem 1.1rem;
-                border-radius: 9999px;
-                border: 1px solid rgba(255,255,255,0.12);
-                background: rgba(255,255,255,0.04);
-                color: rgba(255,255,255,0.65);
-                cursor: pointer;
-                transition: all 0.25s ease;
-                position: relative;
-                overflow: hidden;
-                backdrop-filter: blur(6px);
-                letter-spacing: 0.01em;
-              }
-              .filter-btn::before {
-                content: '';
-                position: absolute;
-                inset: 0;
-                background: linear-gradient(135deg, rgba(139,92,246,0.15), rgba(59,130,246,0.15));
-                opacity: 0;
-                transition: opacity 0.25s ease;
-              }
-              .filter-btn:hover {
-                border-color: rgba(139,92,246,0.5);
-                color: rgba(255,255,255,0.95);
-                transform: translateY(-1px);
-                box-shadow: 0 4px 16px rgba(139,92,246,0.2);
-              }
-              .filter-btn:hover::before {
-                opacity: 1;
-              }
-              .filter-btn.active {
-                background: linear-gradient(135deg, #7c3aed, #2563eb);
-                border-color: transparent;
-                color: #fff;
-                box-shadow: 0 4px 20px rgba(124,58,237,0.45);
-                font-weight: 600;
-              }
-              .filter-btn.active::before {
-                opacity: 0;
-              }
-              .filter-bar-wrap {
-                background: rgba(255,255,255,0.03);
-                border-bottom: 1px solid rgba(255,255,255,0.07);
-                backdrop-filter: blur(12px);
-              }
-              @media (max-width: 640px) {
-                .filter-btn {
-                  font-size: 0.72rem;
-                  padding: 0.35rem 0.85rem;
-                }
-              }
-            </style>
-
-
-            <!-- filters
-            <section class="filter-bar-wrap py-5 sm:py-6 sticky top-16 z-40">
-              <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="flex flex-wrap gap-2 sm:gap-3 justify-center">
-                  <button class="filter-btn active" data-filter="all">✦ All</button>
-                  <button class="filter-btn" data-filter="1">Web Development</button>
-                  <button class="filter-btn" data-filter="2">Digital Marketing</button>
-                  <button class="filter-btn" data-filter="3">UI/UX Design</button>
-                  <button class="filter-btn" data-filter="4">CAD & 3D Modelling</button>
-                  <button class="filter-btn" data-filter="5">Graphic Design</button>
-                  <button class="filter-btn" data-filter="6">Data & Business Analysts</button>
-                </div>
-              </div>
-            </section> -->
-
-        <!-- ══ PROJECT GRID ══ -->
-        <section class="py-12 sm:py-16 md:py-20">
-          <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div id="projectContainer">
-
-              <!-- ── Netgene Technologies (category 1) ── -->
-              <a href="https://netgenetechnologies.com/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 1" style="animation-delay:0s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/736x/75/08/e3/7508e3990857d8ab2c6b83d89bf7eda1.jpg" alt="Demo 1 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">E-Commerce</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart h-6 w-6"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Netgene Technologies</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">
-                      Modern IT solutions for digital transformation and business technology.
-                    </p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Transforming ideas into scalable tech solutions.</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Driving growth through smart digital strategies.</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
+              <a href="https://netgenetechnologies.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
               </a>
-
-              <!-- ── Twsit Institute (category 1) ── -->
-              <a href="https://www.twstinstitute.com/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/736x/f7/26/33/f7263305cf918933a0fce7c5abe5c392.jpg" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Education</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">TWST Institute</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">
-                      A professional training institute offering skill-based courses and career development programs.
-                    </p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Skill-based training.</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Career development programs.</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Icmset (category 1) ── -->
-              <a href="https://www.icmset.co.in/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/736x/a9/2a/af/a92aaf7afdcc998ac1f4170d0ce4f3bf.jpg" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Education</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">ICMSET</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">
-                      Technical training, skill development, and certification for students and professionals.
-                    </p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Industry-relevant training programs.</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Certification and career support.</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Shoppind - Demo (category 1) ── -->
-              <a href="https://shopping-demo001.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/1200x/c9/91/fa/c991fad20ac4e2485a6945c9b78d55d9.jpg" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">E-Commerce</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart h-6 w-6"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">Supabase</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">Razorpay</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Shopping</h3>
-                      <p class="text-muted-foreground mb-4 line-clamp-2">Modern shopping website with seamless browsing, secure checkout, and a user-friendly experience.</p>
-                      <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Feature one</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Feature two</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Real Estate - Demo (category 1) ── -->
-              <a href="https://real-estate-demo002.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/1200x/92/0c/c1/920cc12ffa388adec807233b14b4e315.jpg" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Static </div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Real Estate</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">A sleek platform to explore and discover property listings.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Real estate platform</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Property discovery</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── School - Demo (category 1) ── -->
-              <a href="https://school-demo003.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/736x/5e/38/cc/5e38cc33027b8ca8e2e4248545dedbc4.jpg" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Static</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">School</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">A modern school website showcasing academics and student life.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Education platform</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Academics</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Restaurant - Demo (category 1) ── -->
-              <a href="https://restaurant-demo004.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://i.pinimg.com/736x/90/58/d7/9058d7c57a5d1008a46add450458d96e.jpg" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Static</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Restaurant</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">A stylish restaurant website showcasing menu, ambiance, and dining experience.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Menu showcase</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Dining experience</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Tile 2 (category 1) ── 
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&h=400&fit=crop" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Web Dev</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 2</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">Demo project description goes here.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Feature one</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Feature two</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-
-              <!-- ── Tile 2 (category 1) ── 
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 2" style="animation-delay:0.05s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="1">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?w=600&h=400&fit=crop" alt="Demo 2 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Web Dev</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">HTML</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">CSS</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">JavaScript</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 2</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">Demo project description goes here.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Feature one</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Feature two</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              
-
-              <!-- ── Tile 3 (category 2) ── 
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 3" style="animation-delay:0.1s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="2">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=600&h=400&fit=crop" alt="Demo 3 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Digital Marketing</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone h-6 w-6"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">SEO</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">Ads</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">Analytics</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 3</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">Digital marketing campaign demo project.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Campaign management</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Performance tracking</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Tile 4 (category 3) ── 
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 4" style="animation-delay:0.15s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="3">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600&h=400&fit=crop" alt="Demo 4 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">UI/UX Design</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-smartphone h-6 w-6"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">Figma</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">Prototyping</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">Research</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 4</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">UI/UX design project showcase.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Service booking</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Schedule management</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Tile 5 (category 4) ──
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 5" style="animation-delay:0.2s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="4">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&h=400&fit=crop" alt="Demo 5 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">CAD & 3D</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-cart h-6 w-6"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">AutoCAD</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">Blender</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">3D Print</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 5</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">CAD & 3D modelling project showcase.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Real-time tracking</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Multiple vendors</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Tile 6 (category 5) ── 
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 6" style="animation-delay:0.25s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="5">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=600&h=400&fit=crop" alt="Demo 6 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Graphic Design</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users h-6 w-6"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">Illustrator</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">Photoshop</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">Branding</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 6</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">Graphic design project showcase.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Social networking</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Content sharing</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-              <!-- ── Tile 7 (category 6) ── 
-              <a href="#" target="_blank" rel="noopener noreferrer" class="project-tile group block cursor-pointer focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl animate-slide-up" aria-label="Open Demo 7" style="animation-delay:0.3s">
-                <div class="project rounded-lg border bg-card text-card-foreground shadow-sm glass-elevated hover:shadow-paint hover-tilt-3d transition-all duration-300 group-hover:scale-[1.02] overflow-hidden h-full" data-category="6">
-                  <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=400&fit=crop" alt="Demo 7 project showcase" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-700"/>
-                    <div class="absolute inset-0 bg-gradient-brush opacity-0 group-hover:opacity-20 transition-opacity duration-300 brush-mask"></div>
-                    <div class="absolute inset-0 bg-gradient-to-t from-background/70 to-transparent"></div>
-                    <div class="absolute top-4 left-4">
-                      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold border-transparent bg-background/80 backdrop-blur-sm text-white">Data Analysts</div>
-                    </div>
-                    <div class="absolute top-4 right-4 glass-elevated rounded-full p-2 group-hover:animate-sparkle">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-heart h-6 w-6"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
-                    </div>
-                    <div class="absolute bottom-4 left-4 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-2 group-hover:translate-y-0">
-                      <div class="flex flex-wrap gap-1">
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0s">Python</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.1s">Power BI</div>
-                        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold text-foreground text-xs bg-background/90 backdrop-blur-sm animate-slide-up" style="animation-delay:0.2s">SQL</div>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="p-6 relative">
-                    <h3 class="text-xl font-heading font-semibold mb-2 group-hover:gradient-text transition-all">Demo 7</h3>
-                    <p class="text-muted-foreground mb-4 line-clamp-2">Data & business analytics project showcase.</p>
-                    <div class="space-y-2 mb-4">
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Data visualisation</div>
-                      <div class="flex items-center text-sm text-muted-foreground"><div class="w-1.5 h-1.5 bg-primary rounded-full mr-2 group-hover:bg-paint-warm transition-colors"></div>Business insights</div>
-                    </div>
-                    <div class="flex items-center text-primary group-hover:translate-x-1 transition-transform">
-                      <span class="text-sm font-medium">Open Project</span>
-                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-1 h-4 w-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                    </div>
-                    <div class="absolute bottom-0 right-0 w-12 h-12 bg-gradient-brush opacity-0 group-hover:opacity-30 transition-opacity duration-300 rounded-tl-full"></div>
-                  </div>
-                </div>
-              </a>
-
-            -->
-
-            </div><!-- /#projectContainer -->
-          </div>
-        </section>
-
-        <!-- ══ CTA ══ -->
-        <section class="py-12 sm:py-16 md:py-20 bg-gradient-to-br from-primary/5 to-secondary/5">
-          <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <div class="max-w-4xl mx-auto">
-              <h2 class="text-3xl sm:text-4xl md:text-5xl font-heading font-bold mb-4 sm:mb-6">
-                Ready to Create Your <span class="gradient-text">Success Story?</span>
-              </h2>
-              <p class="text-base sm:text-lg md:text-xl text-muted-foreground mb-6 sm:mb-8 max-w-2xl mx-auto px-4">
-                Let's discuss how we can help you build exceptional digital products that drive growth and delight your users.
-              </p>
-              <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center">
-                <a class="w-full sm:w-auto" href="contact.html">
-                  <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap transition-all duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 bg-gradient-primary text-background font-semibold hover:shadow-neon hover:scale-105 relative overflow-hidden neon-glow h-11 rounded-md w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4 group" aria-label="Discuss your project with our team">
-                    Discuss Your Project
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                  </button>
-                </a>
-                <a class="w-full sm:w-auto" href="contact.html">
-                  <button class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 overflow-hidden border-2 border-neon-magenta bg-transparent text-neon-magenta hover:bg-neon-magenta hover:text-background hover:shadow-neon transition-all duration-300 h-11 rounded-md w-full sm:w-auto text-base sm:text-lg px-6 sm:px-8 py-3 sm:py-4" aria-label="Schedule a consultation call">
-                    Schedule a Call
-                  </button>
-                </a>
-              </div>
             </div>
-          </div>
-        </section>
+          </article>
 
-      </div><!-- /.min-h-screen -->
-
-      <!-- ══ FOOTER ══ -->
-        <footer class="bg-surface border-t border-border/20">
-          <div
-            class="container mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 md:py-16"
-          >
-            <div
-              class="glass-elevated rounded-xl sm:rounded-2xl p-6 sm:p-8 mb-10 sm:mb-12 md:mb-16 text-center"
-            >
-              <h2
-                class="text-2xl sm:text-3xl font-heading font-bold mb-3 sm:mb-4"
-              >
-                Got a product idea?
-                <span class="gradient-text">Let's build it.</span>
-              </h2>
-              <p
-                class="text-sm sm:text-base text-muted-foreground mb-4 sm:mb-6 max-w-2xl mx-auto px-4"
-              >
-                Transform your vision into reality with our expert development
-                team. From MVP to enterprise-scale solutions.
-              </p>
-              <a href="contact.html"
-                ><button
-                  class="inline-flex items-center justify-center gap-2 whitespace-nowrap text-sm font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 relative overflow-hidden text-primary-foreground hover:bg-primary/90 h-11 rounded-md px-8 w-full sm:w-auto bg-gradient-hero hover:shadow-glow transition-all duration-300 group"
-                >
-                  Request a Quote<svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    class="lucide lucide-arrow-right ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform"
-                  >
-                    <path d="M5 12h14"></path>
-                    <path d="m12 5 7 7-7 7"></path>
-                  </svg></button
-              ></a>
+          <!-- 2. TWST Institute -->
+          <article class="project-card" data-category="education">
+            <a href="https://www.twstinstitute.com/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open TWST Institute">
+              <img src="https://i.pinimg.com/736x/f7/26/33/f7263305cf918933a0fce7c5abe5c392.jpg" alt="TWST Institute website" loading="lazy">
+              <span class="project-badge">Education</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>TWST Institute</h3>
+              <p>A professional training institute offering skill-based courses and career development programs.</p>
+              <ul class="project-points">
+                <li>Skill-based training</li>
+                <li>Career development programs</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span>
+              </div>
+              <a href="https://www.twstinstitute.com/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
+              </a>
             </div>
-            <div
-              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8 mb-8 sm:mb-12"
-            >
-              <div class="lg:col-span-1">
-                <a class="flex items-center space-x-2 mb-6" href="/"
-                  ><div
-                    class="w-8 h-8 black rounded-lg flex items-center justify-center"
-                  >
-                    <image src="logo/white logo.png" alt="Divine Devs Logo" class="w-10 h-15" />
-                  </div>
-                  <span class="text-xl font-heading font-bold">Divine Devs</span>
-                </a>
-                <p class="text-muted-foreground mb-6">
-                  We are a creative startup delivering innovative digital and design solutions for modern businesses.
-                  We help transform ideas into powerful digital experiences that drive growth and 
-                  creativity.
-                </p>
-                <div class="space-y-3">
-                  <div class="flex items-center space-x-3 text-sm">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-mail h-4 w-4 text-primary"
-                    >
-                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                      <path
-                        d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
-                      ></path></svg><span>divinedevs06@gmail.com</span>
-                  </div>
-                  <div class="flex items-center space-x-3 text-sm">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-phone h-4 w-4 text-primary"
-                    >
-                      <path
-                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
-                      ></path></svg><span>+91 9499943075</span>
-                  </div>
-                  <div class="flex items-center space-x-3 text-sm">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="2"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      class="lucide lucide-map-pin h-4 w-4 text-primary">
-                      <path
-                        d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
-                      ></path>
-                      <circle cx="12" cy="10" r="3"></circle></svg><span>
-                      Iyyappanthangal, Chennai, Tamil Nadu, India - 600056  
-                      </span
-                    >
-                  </div>
-                </div>
+          </article>
+
+          <!-- 3. ICMSET -->
+          <article class="project-card" data-category="education">
+            <a href="https://www.icmset.co.in/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open ICMSET">
+              <img src="https://i.pinimg.com/736x/a9/2a/af/a92aaf7afdcc998ac1f4170d0ce4f3bf.jpg" alt="ICMSET website" loading="lazy">
+              <span class="project-badge">Education</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>ICMSET</h3>
+              <p>Technical training, skill development, and certification for students and professionals.</p>
+              <ul class="project-points">
+                <li>Industry-relevant training programs</li>
+                <li>Certification and career support</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
               </div>
-              <div>
-                <h3 class="font-heading font-semibold mb-4">Services</h3>
-                <ul class="space-y-3">
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="1. Web Development.html"
-                      >Web Development</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="2. Digital Marketing.html"
-                      >Digital Marketing</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="3. Projects.html"
-                      >Projects</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="4. CAD Design & 3D Modelling.html"
-                      >CAD Design & 3D Modelling</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="5. Graphic Design.html"
-                      >Graphic Design</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="6. Data Analysts & Business Analysts.html"
-                      >Data Analysts & Business Analysts</a
-                    >
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="font-heading font-semibold mb-4">Company</h3>
-                <ul class="space-y-3">
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="about.html"
-                      >About Us</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="careers.html"
-                      >Careers</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="contact.html"
-                      >Contact</a
-                    >
-                  </li>
-                </ul>
-              </div>
-              <div>
-                <h3 class="font-heading font-semibold mb-4">Legal</h3>
-                <ul class="space-y-3">
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="privacy.html"
-                      >Privacy Policy</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      class="text-muted-foreground hover:text-primary transition-colors duration-200"
-                      href="terms.html"
-                      >Terms of Service</a
-                    >
-                  </li>
-                </ul>
-              </div>
+              <a href="https://www.icmset.co.in/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
+              </a>
             </div>
-            <div
-              class="border-t border-border/20 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center gap-4"
-            >
-              <p
-                class="text-muted-foreground text-xs sm:text-sm text-center md:text-left"
-              >
-                © 2026 Divine Devs. All rights reserved.
-              </p>
-              <div class="flex space-x-4 sm:space-x-6">
-                <a
-                  class="text-muted-foreground hover:text-primary text-sm transition-colors"
-                  href="privacy.html"
-                  >Privacy Policy</a
-                ><a
-                  class="text-muted-foreground hover:text-primary text-sm transition-colors"
-                  href="terms.html"
-                  >Terms</a
-                >
+          </article>
+
+          <!-- 4. Shopping demo -->
+          <article class="project-card" data-category="ecommerce">
+            <a href="https://shopping-demo001.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open Shopping demo">
+              <img src="https://i.pinimg.com/1200x/c9/91/fa/c991fad20ac4e2485a6945c9b78d55d9.jpg" alt="Shopping website demo" loading="lazy">
+              <span class="project-badge">E-Commerce</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>Shopping</h3>
+              <p>Modern shopping website with seamless browsing, secure checkout, and a user-friendly experience.</p>
+              <ul class="project-points">
+                <li>Easy product browsing</li>
+                <li>Secure online payments</li>
+              </ul>
+              <div class="project-tags">
+                <span>Supabase</span><span>Razorpay</span><span>JavaScript</span>
               </div>
+              <a href="https://shopping-demo001.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
+              </a>
             </div>
-          </div>
-        </footer>
+          </article>
 
-          <!-- Floating Contact Buttons -->
-        <div style="position:fixed; bottom:20px; right:20px; display:flex; flex-direction:column; gap:10px; z-index:999;">
+          <!-- 5. Real Estate demo -->
+          <article class="project-card" data-category="static">
+            <a href="https://real-estate-demo002.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open Real Estate demo">
+              <img src="https://i.pinimg.com/1200x/92/0c/c1/920cc12ffa388adec807233b14b4e315.jpg" alt="Real estate website demo" loading="lazy">
+              <span class="project-badge">Static</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>Real Estate</h3>
+              <p>A sleek platform to explore and discover property listings.</p>
+              <ul class="project-points">
+                <li>Real estate platform</li>
+                <li>Property discovery</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://real-estate-demo002.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-          <!-- WhatsApp -->
-          <a href="https://wa.me/919499943075" target="_blank"
-            style="width:50px;height:50px;background:#25D366;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
-            <i class="fa-brands fa-whatsapp"></i>
-          </a>
+          <!-- 6. School demo -->
+          <article class="project-card" data-category="static">
+            <a href="https://school-demo003.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open School demo">
+              <img src="https://i.pinimg.com/736x/5e/38/cc/5e38cc33027b8ca8e2e4248545dedbc4.jpg" alt="School website demo" loading="lazy">
+              <span class="project-badge">Static</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>School</h3>
+              <p>A modern school website showcasing academics and student life.</p>
+              <ul class="project-points">
+                <li>Education platform</li>
+                <li>Academics</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://school-demo003.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
-          <!-- Phone -->
-          <a href="tel:+919499943075"
-            style="width:50px;height:50px;background:#2563eb;color:white;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;">
-            <i class="fa-solid fa-phone"></i>
-          </a>
-
-          <!-- Scroll Top -->
-          <button onclick="scrollToTop()"
-            style="width:50px;height:50px;background:#333;color:white;border:none;border-radius:50%;cursor:pointer;">
-            <i class="fa-solid fa-arrow-up"></i>
-          </button>
+          <!-- 7. Restaurant demo -->
+          <article class="project-card" data-category="static">
+            <a href="https://restaurant-demo004.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-thumb" aria-label="Open Restaurant demo">
+              <img src="https://i.pinimg.com/736x/90/58/d7/9058d7c57a5d1008a46add450458d96e.jpg" alt="Restaurant website demo" loading="lazy">
+              <span class="project-badge">Static</span>
+              <span class="project-visit"><i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+            </a>
+            <div class="project-body">
+              <h3>Restaurant</h3>
+              <p>A stylish restaurant website showcasing menu, ambiance, and dining experience.</p>
+              <ul class="project-points">
+                <li>Menu showcase</li>
+                <li>Dining experience</li>
+              </ul>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <a href="https://restaurant-demo004.netlify.app/" target="_blank" rel="noopener noreferrer" class="project-link">
+                Open Project <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </article>
 
         </div>
+
+        <!-- Shown only when a filter has no projects -->
+        <div class="no-results" id="noResults">
+          <i class="fa-solid fa-layer-group"></i>
+          <h3>More projects coming soon</h3>
+          <p>We're adding new work in this category.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- CTA (same as home page) -->
+    <section class="cta-section container">
+
+      <div class="rocket-icon">
+        <i class="fa-solid fa-rocket"></i>
+      </div>
+
+      <div class="cta-content">
+        <p class="cta-label">Ready to start?</p>
+
+        <h2>Ready to Create Your Success Story?</h2>
+
+        <p class="cta-description">
+          Let's discuss how we can help you build exceptional digital products.
+        </p>
+      </div>
+
+      <a href="contact.html" class="btn btn-light">
+        Discuss Your Project
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER (same as home page, links fixed) -->
+  <footer id="contact">
+
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+
+        <a href="index.html#home" class="logo footer-logo">
+          <img src="logo/4. icon black.png" alt="Divine Devs">
+          <span>Divine Devs</span>
+        </a>
+
+        <p>Ideas. Innovation. Implementation.</p>
+
+        <div class="social-links">
+          <a href="https://www.instagram.com/divinedevs_off?avpt=MWkyYTl1MzlwZHlqeA==" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/divinedevs/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/919499943075" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/people/Divine-devs/61596247591802/" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        </div>
+
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="index.html#home">Home</a>
+        <a href="about.html">About</a>
+        <a href="service.html">Services</a>
+        <a href="Portfolio.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+
+      <div class="footer-column">
+        <h3>Our Services</h3>
+        <a href="1. Web Development.html">Web Development</a>
+        <a href="2. Digital Marketing.html">Digital Marketing</a>
+        <a href="5. Graphic Design.html">Graphic Designs</a>
+        <a href="4. CAD Design & 3D Modelling.html">CAD Design & 3D Modelling</a>
+        <a href="3. Engineering Projects.html">Engineering Projects</a>
+        <a href="6. Business & Data Analytics.html">Business Analytics</a>
+      </div>
+
+
+      <div class="footer-column contact-column">
+        <h3>Get in Touch</h3>
+
+        <a href="mailto:divinedevs06@gmail.com">
+          <i class="fa-solid fa-envelope"></i>
+          divinedevs06@gmail.com
+        </a>
+
+        <a href="tel:+919499943075">
+          <i class="fa-solid fa-phone"></i>
+          +91 94999 43075
+        </a>
+
+        <p>
+          <i class="fa-solid fa-location-dot"></i>
+          Iyyappanthangal, Chennai, Tamil Nadu, India - 600056
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="copyright">
+      <div class="container copyright-content">
+        <p>© 2026 Divine Devs. All rights reserved.</p>
+        <p>Designed with <span>♥</span> by <b>Divine Devs</b></p>
       </div>
     </div>
 
-        <script>
-        function scrollToTop(){
-        window.scrollTo({
-        top:0,
-        behavior:"smooth"
-        });
-        }
-        </script>
+  </footer>
 
-    <!-- Starry Mouse Trail Effect -->
-    <script>
-      document.addEventListener("mousemove", e => {
+  <script>
+/* DIVINE DEVS - RESPONSIVE NAVIGATION */
 
-      let star = document.createElement("div");
+document.addEventListener("DOMContentLoaded", () => {
+  const menuToggle = document.getElementById("menuToggle");
+  const navLinks = document.getElementById("navLinks");
+  const header = document.querySelector(".header");
 
-      star.style.position="fixed";
-      star.style.width="4px";
-      star.style.height="4px";
-      star.style.background="white";
-      star.style.borderRadius="50%";
-      star.style.pointerEvents="none";
-      star.style.boxShadow="0 0 10px cyan,0 0 20px purple";
+  if (!menuToggle || !navLinks) return;
 
-      star.style.left=e.clientX+"px";
-      star.style.top=e.clientY+"px";
+  const menuIcon = menuToggle.querySelector("i");
 
-      document.body.appendChild(star);
+  // Open and close the mobile menu
+  function setMenuOpen(isOpen) {
+    navLinks.classList.toggle("show", isOpen);
 
-      setTimeout(()=>{
-      star.style.opacity="0";
-      star.style.transform="scale(2)";
-      star.style.transition="0.6s";
-      },10);
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute(
+      "aria-label",
+      isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
 
-      setTimeout(()=>{
-      star.remove();
-      },600);
+    if (menuIcon) {
+      menuIcon.classList.toggle("fa-bars", !isOpen);
+      menuIcon.classList.toggle("fa-xmark", isOpen);
+    }
+  }
 
+  // Mobile menu toggle button
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navLinks.classList.contains("show");
+    setMenuOpen(!isOpen);
+  });
+
+  // Close menu after clicking a navigation link
+  navLinks.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      setMenuOpen(false);
+
+      navLinks.querySelectorAll("a").forEach((item) => {
+        item.classList.remove("active");
       });
-    </script>
 
-            <!-- Project Filtering Script -->
-        <script>
-        const buttons = document.querySelectorAll("[data-filter]");
-        const projects = document.querySelectorAll(".project");
+      link.classList.add("active");
+    });
+  });
 
-        // Show all projects on load
-        projects.forEach(project => {
-          project.closest('a') && (project.closest('a').style.display = "block");
-          project.style.display = "block";
-        });
+  // Close menu when clicking outside the navbar
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".navbar")) {
+      setMenuOpen(false);
+    }
+  });
 
-        buttons.forEach(button => {
-          button.addEventListener("click", () => {
-            const filter = button.dataset.filter;
+  // Close menu using Escape key
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      setMenuOpen(false);
+      menuToggle.focus();
+    }
+  });
 
-            projects.forEach(project => {
-              const tile = project.closest('a') || project;
-              if (filter === "all" || project.dataset.category === filter) {
-                tile.style.display = "block";
-              } else {
-                tile.style.display = "none";
-              }
-            });
+  // Close mobile menu when switching to desktop screen
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 850) {
+      setMenuOpen(false);
+    }
+  });
 
-            // active button style
-            buttons.forEach(btn => btn.classList.remove("active"));
-            button.classList.add("active");
-          });
-        });        
-        </script>
-    <!-- Correct Vite Entry Point -->
-  </body>
+  // Sticky navbar scroll effect
+  function updateHeaderOnScroll() {
+    if (header) {
+      header.classList.toggle("scrolled", window.scrollY > 50);
+    }
+  }
+
+  updateHeaderOnScroll();
+
+  window.addEventListener("scroll", updateHeaderOnScroll, {
+    passive: true
+  });
+});
+
+/* DIVINE DEVS - PORTFOLIO FILTER */
+
+document.addEventListener("DOMContentLoaded", () => {
+  const buttons = document.querySelectorAll(".filter-btn");
+  const cards = document.querySelectorAll(".project-card");
+  const emptyMessage = document.getElementById("noResults");
+
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+      let visibleCount = 0;
+
+      // Show or hide each card based on its data-category
+      cards.forEach((card) => {
+        const match = filter === "all" || card.dataset.category === filter;
+        card.classList.toggle("hide", !match);
+
+        if (match) {
+          visibleCount++;
+
+          // Restart the fade-in animation
+          card.style.animation = "none";
+          card.offsetHeight; // force reflow
+          card.style.animation = "";
+        }
+      });
+
+      // Highlight the clicked button
+      buttons.forEach((btn) => btn.classList.remove("active"));
+      button.classList.add("active");
+
+      // Show message if nothing matches
+      if (emptyMessage) {
+        emptyMessage.classList.toggle("show", visibleCount === 0);
+      }
+    });
+  });
+});
+  </script>
+
+</body>
 </html>
